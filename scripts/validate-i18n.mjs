@@ -6,6 +6,7 @@ import en from '../i18n/locales/en.mjs';
 import ru from '../i18n/locales/ru.mjs';
 import facts from '../i18n/facts.mjs';
 import registry from '../i18n/registry.mjs';
+import {newsLocaleKeys} from './news-pages.mjs';
 
 const root = path.resolve(path.dirname(new URL(import.meta.url).pathname), '..');
 const tokenPattern = /{{(text|attr|json|js|fact|factAttr|factJson|factJs|options):([A-Za-z0-9_.-]+)}}/g;
@@ -74,7 +75,7 @@ function assertTokenUsage() {
       if (factTokenKinds.has(kind)) factUsed.add(key);
       if (kind === 'options' && !['countries', 'purposes'].includes(key)) fail(`Unknown options token ${key} in ${file}`);
     }
-    const residue = html.replace(tokenPattern, '').replace(vehicleTokenPattern, '').match(/{{[^}]+}}/g);
+    const residue = html.replace(tokenPattern, '').replace(vehicleTokenPattern, '').replace(/{{news:(title|titleAttr|summaryAttr|schema|article|list|llms)}}/g, '').match(/{{[^}]+}}/g);
     if (residue) fail(`Unsupported token in ${file}: ${residue[0]}`);
   }
   const allKeys = new Set(Object.keys(en));
@@ -95,6 +96,7 @@ function assertTokenUsage() {
     'vehicle.category.passengerCommercialVan',
     'vehicle.cta.sourceModel'
   ]);
+  for (const key of [...newsLocaleKeys(facts), 'news.read', 'news.source']) structuredOptionKeys.add(key);
   for (const key of allKeys) {
     const usedByStructuredOptions = key.startsWith('countries.') || key.startsWith('form.countryGroups.') || key.startsWith('form.country.') || structuredOptionKeys.has(key);
     if (!localeUsed.has(key) && !usedByStructuredOptions) fail(`Unused locale key: ${key}`);

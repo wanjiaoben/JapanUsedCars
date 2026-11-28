@@ -336,5 +336,14 @@ export default {
   "home.guides.hk.link": "Read the Hong Kong guide",
   "home.guides.auction.title": "Reading an auction sheet",
   "home.guides.auction.text": "Overall grades, interior grades, body map damage codes, and Japanese era years explained in plain English.",
-  "home.guides.auction.link": "Read the auction sheet guide"
+  "home.guides.auction.link": "Read the auction sheet guide",
+  "nav.news": "News",
+  "news.title": "Trade news",
+  "news.intro": "Import deadlines and practical updates for buyers sourcing vehicles from Japan.",
+  "news.read": "Read article",
+  "news.back": "All news",
+  "news.source": "Official source",
+  "news.kenya.title": "Shipping a used car from Japan to Kenya? A December departure is not enough for a 2019 registration",
+  "news.kenya.summary": "In a notice dated 24 November, the Kenya Bureau of Standards (KEBS) said that from 1 January 2027 only right-hand-drive used vehicles first registered on or after 1 January 2020 will be admitted. The date to check is first registration, not manufacture.",
+  "news.kenya.body": "Vehicles imported from Japan must carry a Certificate of Roadworthiness (CoR) issued by QISJ on behalf of KEBS. Vehicles first registered in 2019 will not be admitted after 31 December 2026, when their certificates also expire. Sailing from Japan before year-end does not extend that deadline. Before bidding or paying a deposit, ask the exporter to check the registration date, certificate and expected arrival for the individual vehicle. If arrival slips into January, consider a right-hand-drive vehicle first registered in 2020 or later."
 };
