@@ -443,6 +443,8 @@ function decodeHtmlEntities(value) {
     .replace(/&quot;/g, '"')
     .replace(/&#39;/g, "'")
     .replace(/&nbsp;/g, ' ')
+    .replace(/&rarr;/g, '→')
+    .replace(/&larr;/g, '←')
     .replace(/&#(\d+);/g, (_, code) => String.fromCodePoint(Number(code)))
     .replace(/&#x([0-9a-f]+);/gi, (_, code) => String.fromCodePoint(Number.parseInt(code, 16)));
 }
@@ -458,6 +460,7 @@ function collectAllowedLatinItems() {
   add('OKINAWA AUTO', 'brand display name');
   add(facts.brand.network, 'brand network id');
   add('WhatsApp', 'contact channel');
+  for (const name of ['KEBS', 'QISJ', 'CoR', 'CATALINA JAPAN K.K.']) add(name, 'HB-431 approved official or company name');
   add('WeChat', 'contact channel');
   add(facts.contact.email, 'contact email');
   add(facts.site.host, 'site host');
@@ -520,6 +523,12 @@ function assertRussianLatinRegressionTests() {
     'Send Inquiry',
     'Payment is Safe',
     'Never send payment',
+    'KEBS and QISJ require a CoR from CATALINA JAPAN K.K. Contact us on WhatsApp.',
+    'KEBSextra',
+    'extraQISJ',
+    'CoRextra',
+    'CATALINA JAPAN K.K.extra',
+    'WhatsAppextra',
     'This sentence must never pass the Russian translation validator.'
   ];
   for (const phrase of blocked) {
@@ -533,7 +542,7 @@ function assertRussianLatinRegressionTests() {
     }
     if (!failed) fail(`Latin regression did not fail: ${phrase}`);
   }
-  const allowedProbe = collectAllowedLatinItems().map((item) => `<span>${item.value}</span>`).join('\n');
+  const allowedProbe = collectAllowedLatinItems().map((item) => `<span>${item.value}</span>`).join('\n') + '<span>&larr; &rarr; &#75;EBS QISJ CoR</span>';
   assertRussianLatinAllowlist([{ file: 'injected:allowed-latin-spans', html: `<html lang="ru"><head><title>Проверка</title></head><body>${allowedProbe}</body></html>` }]);
   console.log('latin allowlist positive probe passed');
 }
