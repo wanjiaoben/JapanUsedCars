@@ -1,4 +1,6 @@
-export default {
+import facts from './facts.mjs';
+import {newsPageRecords} from '../scripts/news-pages.mjs';
+const registry = {
   "sourceLocale": "en",
   "locales": {
     "en": {
@@ -179,6 +181,18 @@ export default {
       "urlPath": {
         "en": "/auction-sheet/"
       }
+    },
+    {
+      "id": "news",
+      "template": "news-index.html",
+      "output": {
+        "en": "news/index.html",
+        "ru": "ru/news/index.html"
+      },
+      "urlPath": {
+        "en": "/news/",
+        "ru": "/ru/news/"
+      }
     }
   ],
   "hiddenPages": [
@@ -188,3 +202,5 @@ export default {
     }
   ]
 };
+registry.pages.push(...newsPageRecords(facts, registry.locales));
+export default registry;

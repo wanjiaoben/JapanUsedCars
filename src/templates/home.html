@@ -529,6 +529,7 @@
       footer { flex-direction: column; align-items: flex-start; padding: 2rem 1.5rem; }
     }
   .locale-switch{display:inline-flex;align-items:center;gap:.35rem;margin-left:.75rem;font-family:'DM Sans',sans-serif;font-size:.78rem;letter-spacing:.04em}.locale-switch a,.locale-switch span{color:inherit;text-decoration:none;border:1px solid rgba(255,255,255,.3);padding:.35rem .45rem;border-radius:3px}.locale-switch .active{font-weight:700;background:rgba(255,255,255,.14)}
+.news-entry{color:var(--gold-light);text-decoration:none;white-space:nowrap;font-size:.85rem} @media(max-width:600px){nav{flex-wrap:wrap;gap:.6rem}.news-entry{padding:.4rem 0}}
 </style>
 <link rel="canonical" href="{{factAttr:site.url}}/">
   <link rel="alternate" hreflang="x-default" href="{{factAttr:site.url}}/">
@@ -576,6 +577,7 @@
     <li><a href="/pricing/">{{text:nav.pricing}}</a></li>
     <li><a href="#contact">{{text:nav.contact}}</a></li>
   </ul>
+  <a class="news-entry" href="/news/">{{text:nav.news}}</a>
   <button class="nav-lang" onclick="scrollToJP()">日本語</button>
   <span class="locale-switch" aria-label="Language switcher"><span class="active" aria-current="page">EN</span><span aria-hidden="true">/</span><a href="/ru/">RU</a></span>
 </nav>
@@ -938,6 +940,7 @@
   <div class="footer-logo">{{fact:brand.displayName}}</div>
   <div class="footer-text">© 2024 {{fact:brand.name}} · {{fact:site.host}} · {{text:footer.location}}</div>
   <div class="footer-links">
+      <a href="/news/">{{text:nav.news}}</a>
     <a href="#services">{{text:nav.services}}</a>
     <a href="#vehicles">{{text:nav.vehicles}}</a>
     <a href="/how-it-works/">{{text:nav.how}}</a>

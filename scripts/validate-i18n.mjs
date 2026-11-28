@@ -6,6 +6,7 @@ import en from '../i18n/locales/en.mjs';
 import ru from '../i18n/locales/ru.mjs';
 import facts from '../i18n/facts.mjs';
 import registry from '../i18n/registry.mjs';
+import {newsLocaleKeys} from './news-pages.mjs';
 
 const root = path.resolve(path.dirname(new URL(import.meta.url).pathname), '..');
 const tokenPattern = /{{(text|attr|json|js|fact|factAttr|factJson|factJs|options):([A-Za-z0-9_.-]+)}}/g;
@@ -74,7 +75,7 @@ function assertTokenUsage() {
       if (factTokenKinds.has(kind)) factUsed.add(key);
       if (kind === 'options' && !['countries', 'purposes'].includes(key)) fail(`Unknown options token ${key} in ${file}`);
     }
-    const residue = html.replace(tokenPattern, '').replace(vehicleTokenPattern, '').match(/{{[^}]+}}/g);
+    const residue = html.replace(tokenPattern, '').replace(vehicleTokenPattern, '').replace(/{{news:(title|titleAttr|summaryAttr|schema|article|list|llms)}}/g, '').match(/{{[^}]+}}/g);
     if (residue) fail(`Unsupported token in ${file}: ${residue[0]}`);
   }
   const allKeys = new Set(Object.keys(en));
@@ -95,6 +96,7 @@ function assertTokenUsage() {
     'vehicle.category.passengerCommercialVan',
     'vehicle.cta.sourceModel'
   ]);
+  for (const key of [...newsLocaleKeys(facts), 'news.read', 'news.source']) structuredOptionKeys.add(key);
   for (const key of allKeys) {
     const usedByStructuredOptions = key.startsWith('countries.') || key.startsWith('form.countryGroups.') || key.startsWith('form.country.') || structuredOptionKeys.has(key);
     if (!localeUsed.has(key) && !usedByStructuredOptions) fail(`Unused locale key: ${key}`);
@@ -441,6 +443,8 @@ function decodeHtmlEntities(value) {
     .replace(/&quot;/g, '"')
     .replace(/&#39;/g, "'")
     .replace(/&nbsp;/g, ' ')
+    .replace(/&rarr;/g, '→')
+    .replace(/&larr;/g, '←')
     .replace(/&#(\d+);/g, (_, code) => String.fromCodePoint(Number(code)))
     .replace(/&#x([0-9a-f]+);/gi, (_, code) => String.fromCodePoint(Number.parseInt(code, 16)));
 }
@@ -456,6 +460,7 @@ function collectAllowedLatinItems() {
   add('OKINAWA AUTO', 'brand display name');
   add(facts.brand.network, 'brand network id');
   add('WhatsApp', 'contact channel');
+  for (const name of ['KEBS', 'QISJ', 'CoR', 'CATALINA JAPAN K.K.']) add(name, 'HB-431 approved official or company name');
   add('WeChat', 'contact channel');
   add(facts.contact.email, 'contact email');
   add(facts.site.host, 'site host');
@@ -518,6 +523,12 @@ function assertRussianLatinRegressionTests() {
     'Send Inquiry',
     'Payment is Safe',
     'Never send payment',
+    'KEBS and QISJ require a CoR from CATALINA JAPAN K.K. Contact us on WhatsApp.',
+    'KEBSextra',
+    'extraQISJ',
+    'CoRextra',
+    'CATALINA JAPAN K.K.extra',
+    'WhatsAppextra',
     'This sentence must never pass the Russian translation validator.'
   ];
   for (const phrase of blocked) {
@@ -531,7 +542,7 @@ function assertRussianLatinRegressionTests() {
     }
     if (!failed) fail(`Latin regression did not fail: ${phrase}`);
   }
-  const allowedProbe = collectAllowedLatinItems().map((item) => `<span>${item.value}</span>`).join('\n');
+  const allowedProbe = collectAllowedLatinItems().map((item) => `<span>${item.value}</span>`).join('\n') + '<span>&larr; &rarr; &#75;EBS QISJ CoR</span>';
   assertRussianLatinAllowlist([{ file: 'injected:allowed-latin-spans', html: `<html lang="ru"><head><title>Проверка</title></head><body>${allowedProbe}</body></html>` }]);
   console.log('latin allowlist positive probe passed');
 }

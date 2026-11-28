@@ -63,4 +63,28 @@
   <url>
     <loc>https://japanusedcars.nice.okinawa/auction-sheet/</loc>
   </url>
+  <url>
+    <loc>https://japanusedcars.nice.okinawa/news/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://japanusedcars.nice.okinawa/news/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://japanusedcars.nice.okinawa/ru/news/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://japanusedcars.nice.okinawa/news/" />
+  </url>
+  <url>
+    <loc>https://japanusedcars.nice.okinawa/ru/news/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://japanusedcars.nice.okinawa/news/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://japanusedcars.nice.okinawa/ru/news/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://japanusedcars.nice.okinawa/news/" />
+  </url>
+  <url>
+    <loc>https://japanusedcars.nice.okinawa/news/kenya-used-car-import-age-limit-2027/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://japanusedcars.nice.okinawa/news/kenya-used-car-import-age-limit-2027/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://japanusedcars.nice.okinawa/ru/news/kenya-used-car-import-age-limit-2027/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://japanusedcars.nice.okinawa/news/kenya-used-car-import-age-limit-2027/" />
+  </url>
+  <url>
+    <loc>https://japanusedcars.nice.okinawa/ru/news/kenya-used-car-import-age-limit-2027/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://japanusedcars.nice.okinawa/news/kenya-used-car-import-age-limit-2027/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://japanusedcars.nice.okinawa/ru/news/kenya-used-car-import-age-limit-2027/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://japanusedcars.nice.okinawa/news/kenya-used-car-import-age-limit-2027/" />
+  </url>
 </urlset>

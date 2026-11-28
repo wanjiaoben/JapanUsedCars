@@ -190,5 +190,19 @@ export default {
   ],
   "analytics": {
     "beaconUrl": "https://analytics.nice.okinawa/beacon.js"
+  },
+  "news": {
+    "kenya-2027": {
+      "id": "kenya-2027",
+      "slug": "kenya-used-car-import-age-limit-2027",
+      "date": "2026-11-28",
+      "author": "CATALINA JAPAN K.K.",
+      "sourceUrl": "https://www.gaa.go.ke/sites/default/files/2026-11/MyGov%20November%2024%2C%202026.pdf",
+      "titleKey": "news.kenya.title",
+      "summaryKey": "news.kenya.summary",
+      "bodyKeys": [
+        "news.kenya.body"
+      ]
+    }
   }
 };

@@ -228,6 +228,7 @@ function injectContactDock(html, locale, page) {
 }
 function renderPage(page, locale) {
   let html = read(`src/templates/${page.template}`);
+  html = html.replace(/{{news:([A-Za-z]+)}}/g, (_, kind) => renderNews(kind, locale, page));
   html = html.replace(vehicleTokenPattern, () => renderVehicles(locale));
   html = html.replace(tokenPattern, (_, type, key) => resolveToken(type, key, locale));
   if (/{{[^}]+}}/.test(html)) throw new Error(`Residual token in ${page.template} for ${locale}`);
@@ -262,10 +263,32 @@ function renderSitemap() {
   write('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n${urls.join('\n')}\n${retainedUrls.join('')}</urlset>\n`);
 }
 function renderLlms() {
-  const template = read('src/templates/llms.txt');
+  const template = read('src/templates/llms.txt').replace('{{news:llms}}', renderNews('llms', registry.sourceLocale));
   const body = template.replace(tokenPattern, (_, type, key) => resolveToken(type, key, registry.sourceLocale));
   if (/{{[^}]+}}/.test(body)) throw new Error('Residual token in llms.txt');
   write('llms.txt', body);
+}
+
+function renderNews(kind, locale, page) {
+  const articles = Object.values(facts.news).sort((a, b) => b.date.localeCompare(a.date));
+  const articlePage = record => registry.pages.find(item => item.newsId === record.id);
+  const title = record => requireLocale(locale, record.titleKey);
+  const summary = record => requireLocale(locale, record.summaryKey);
+  if (kind === 'llms') {
+    return Object.keys(registry.locales).map(code => {
+      const list = registry.pages.find(item => item.id === 'news');
+      return `${requireLocale(code, 'news.title')}: ${facts.site.url}${list.urlPath[code]}\n` + articles.map(record => `- ${requireLocale(code, record.titleKey)}: ${facts.site.url}${articlePage(record).urlPath[code]}`).join('\n');
+    }).join('\n\n');
+  }
+  if (kind === 'list') return articles.map(record => `<article class="news-card" data-news-id="${escapeAttr(record.id)}"><time datetime="${record.date}">${record.date}</time><h2><a href="${escapeAttr(articlePage(record).urlPath[locale])}">${escapeHtml(title(record))}</a></h2><p>${escapeHtml(summary(record))}</p><a class="news-read" href="${escapeAttr(articlePage(record).urlPath[locale])}">${escapeHtml(requireLocale(locale, 'news.read'))} &rarr;</a></article>`).join('\n');
+  const record = facts.news[page.newsId];
+  if (!record) throw new Error(`Missing news record: ${page.newsId}`);
+  if (kind === 'title') return escapeHtml(title(record));
+  if (kind === 'titleAttr') return escapeAttr(title(record));
+  if (kind === 'summaryAttr') return escapeAttr(summary(record));
+  if (kind === 'schema') return `<script type="application/ld+json">${JSON.stringify({'@context':'https://schema.org','@type':'NewsArticle',headline:title(record),description:summary(record),datePublished:record.date,mainEntityOfPage:absolutize(locale,page),author:{'@type':'Organization',name:record.author}}).replace(/</g,'\\u003c')}</script>`;
+  if (kind === 'article') return `<article class="news-article" data-news-id="${escapeAttr(record.id)}"><h1>${escapeHtml(title(record))}</h1><p class="news-meta"><time datetime="${record.date}">${record.date}</time> · ${escapeHtml(record.author)}</p><p class="lead">${escapeHtml(summary(record))}</p>${record.bodyKeys.map(key => `<p>${escapeHtml(requireLocale(locale,key))}</p>`).join('\n')}<p class="news-source"><a href="${escapeAttr(record.sourceUrl)}">${escapeHtml(requireLocale(locale,'news.source'))}</a></p></article>`;
+  throw new Error(`Unknown news token: ${kind}`);
 }
 
 for (const page of registry.pages) {
