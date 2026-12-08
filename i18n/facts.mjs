@@ -192,6 +192,19 @@ export default {
     "beaconUrl": "https://analytics.nice.okinawa/beacon.js"
   },
   "news": {
+    "us-25-year-dec-2001": {
+      "id": "us-25-year-dec-2001",
+      "slug": "japan-cars-december-2001-us-import-legal",
+      "date": "2026-12-08",
+      "author": "CATALINA JAPAN K.K.",
+      "sourceUrl": "https://www.ecfr.gov/current/title-49/subtitle-B/chapter-V/part-591/section-591.5",
+      "titleKey": "news.us25.title",
+      "summaryKey": "news.us25.summary",
+      "bodyKeys": [
+        "news.us25.body",
+        "news.us25.body2"
+      ]
+    },
     "kenya-2027": {
       "id": "kenya-2027",
       "slug": "kenya-used-car-import-age-limit-2027",
