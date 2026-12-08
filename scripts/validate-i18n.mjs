@@ -461,6 +461,7 @@ function collectAllowedLatinItems() {
   add(facts.brand.network, 'brand network id');
   add('WhatsApp', 'contact channel');
   for (const name of ['KEBS', 'QISJ', 'CoR', 'CATALINA JAPAN K.K.']) add(name, 'HB-431 approved official or company name');
+  for (const name of ['49 CFR 591.5(i)(1)', 'EPA', 'Section 232', 'DMV', 'CARB', 'JUC']) add(name, 'Muse-1208-04 approved regulation, agency and brand names');
   add('WeChat', 'contact channel');
   add(facts.contact.email, 'contact email');
   add(facts.site.host, 'site host');
