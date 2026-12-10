@@ -192,6 +192,19 @@ export default {
     "beaconUrl": "https://analytics.nice.okinawa/beacon.js"
   },
   "news": {
+    "us-25-year-2027-calendar": {
+      "id": "us-25-year-2027-calendar",
+      "slug": "us-25-year-rule-2027-eligibility-calendar",
+      "date": "2026-12-10",
+      "author": "CATALINA JAPAN K.K.",
+      "sourceUrl": "https://drivenlife.co/articles/import-eligibility-calendar/",
+      "titleKey": "news.us25cal.title",
+      "summaryKey": "news.us25cal.summary",
+      "bodyKeys": [
+        "news.us25cal.body",
+        "news.us25cal.body2"
+      ]
+    },
     "us-25-year-dec-2001": {
       "id": "us-25-year-dec-2001",
       "slug": "japan-cars-december-2001-us-import-legal",
