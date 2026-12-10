@@ -203,7 +203,11 @@ export default {
       "bodyKeys": [
         "news.us25cal.body",
         "news.us25cal.body2"
-      ]
+      ],
+      "related": {
+        "path": "/cars/nissan-skyline-gt-r-nur-bnr34/",
+        "labelKey": "news.us25cal.related"
+      }
     },
     "us-25-year-dec-2001": {
       "id": "us-25-year-dec-2001",

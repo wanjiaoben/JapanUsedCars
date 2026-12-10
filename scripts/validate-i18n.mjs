@@ -463,6 +463,7 @@ function collectAllowedLatinItems() {
   for (const name of ['KEBS', 'QISJ', 'CoR', 'CATALINA JAPAN K.K.']) add(name, 'HB-431 approved official or company name');
   for (const name of ['49 CFR 591.5(i)(1)', 'EPA', 'Section 232', 'DMV', 'CARB', 'JUC']) add(name, 'Muse-1208-04 approved regulation, agency and brand names');
   for (const name of ['Driven Life', 'Honda Civic Type R EP3', 'EP3', 'GT-R Nür BNR34', 'Lancer Evolution VII GT-A', 'RX-7 Spirit R FD3S', 'RX-7 Spirit R', 'GT-R Nür', 'NSX-R NA2', 'N-Box JF1']) add(name, 'Muse-1210-08 approved source and car model names');
+  for (const name of ['Nissan Skyline GT-R Nür (BNR34)', 'Nissan Skyline GT-R Nür', 'Skyline GT-R V-spec II Nür', 'M-spec Nür', 'BNR34', 'R34', 'GT-R Nür', 'Nür', 'Driven Life']) add(name, 'HB-738 car model and source names');
   add('WeChat', 'contact channel');
   add(facts.contact.email, 'contact email');
   add(facts.site.host, 'site host');

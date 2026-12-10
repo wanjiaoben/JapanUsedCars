@@ -68,6 +68,18 @@ const registry = {
       }
     },
     {
+      "id": "car-gtr-nur-bnr34",
+      "template": "model-25yr-gtr-nur.html",
+      "output": {
+        "en": "cars/nissan-skyline-gt-r-nur-bnr34/index.html",
+        "ru": "ru/cars/nissan-skyline-gt-r-nur-bnr34/index.html"
+      },
+      "urlPath": {
+        "en": "/cars/nissan-skyline-gt-r-nur-bnr34/",
+        "ru": "/ru/cars/nissan-skyline-gt-r-nur-bnr34/"
+      }
+    },
+    {
       "id": "uk",
       "template": "country-uk.html",
       "locales": [
