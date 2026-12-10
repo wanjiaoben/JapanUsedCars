@@ -357,5 +357,19 @@ export default {
   "news.us25cal.title": "US 25-Year Rule: The 2027 Eligibility Calendar — EP3 Now Eligible, GT-R Nür and RX-7 Spirit R Follow Next Year",
   "news.us25cal.summary": "The US 25-year rule is counted from a vehicle's date of manufacture. According to calculations by Driven Life on 9 December 2026, vehicles built in December 2001 reach 25 years this month; among them, the earliest Honda Civic Type R EP3 cars (launched on 6 December 2001) are already eligible. In 2027, the GT-R Nür BNR34 and Lancer Evolution VII GT-A follow in February, the RX-7 Spirit R FD3S in April, and models including the NSX-R NA2 in May. Under Canada's 15-year rule, the N-Box JF1 also reaches eligibility this month.",
   "news.us25cal.body": "For buyers planning to bid on Japanese used cars, eligibility depends on the month and year of manufacture, not the model year. Before bidding, obtain a photograph of the manufacturer's plate to confirm the build month and year, then judge whether the car has reached the import-eligible point.",
-  "news.us25cal.body2": "JUC provides Japanese used-car auction bidding and export services: japanusedcars.nice.okinawa. Fees are confirmed in a written quotation."
+  "news.us25cal.body2": "JUC provides Japanese used-car auction bidding and export services: japanusedcars.nice.okinawa. Fees are confirmed in a written quotation.",
+  "car.gtrnur.metaTitle": "Nissan Skyline GT-R Nür (BNR34): US 25-Year Import Eligibility",
+  "car.gtrnur.metaDesc": "The Skyline GT-R V-spec II Nür and M-spec Nür (BNR34) reach the US 25-year rule from February 2027, counted from each car's build month. How to check the plate and source one from Japan.",
+  "car.gtrnur.tag": "US 25-year rule · Model guide",
+  "car.gtrnur.title": "Nissan Skyline GT-R Nür (BNR34): US import eligibility from February 2027",
+  "car.gtrnur.lead": "The US 25-year rule is counted from each car's date of manufacture. The Skyline GT-R V-spec II Nür and M-spec Nür (BNR34) went on sale on 26 February 2002. According to Driven Life's import eligibility calendar, the first Nür cars reach 25 years in February 2027, and every car is old enough by August 2027.",
+  "car.gtrnur.h.dates": "Key dates",
+  "car.gtrnur.dates": "On sale in Japan: 26 February 2002. R34 production ended in August 2002. US 25-year rule: from February 2027 for the earliest cars; every car by August 2027. Because eligibility runs from the build date, cars built later in 2002 become eligible later in 2027.",
+  "car.gtrnur.h.plate": "Check the build month, not the model year",
+  "car.gtrnur.plate": "Eligibility depends on the month and year of manufacture, not the model year. Before bidding, obtain a photograph of the manufacturer's plate to confirm the build month and year, then judge whether the car has reached the import-eligible point.",
+  "car.gtrnur.h.juc": "Sourcing a GT-R Nür through JUC",
+  "car.gtrnur.juc": "JUC, operated by CATALINA JAPAN K.K., provides Japanese used-car auction bidding and export services for overseas buyers. Fees are confirmed in a written quotation. Tell us by WhatsApp or email which car you are looking for and where it will be imported.",
+  "car.gtrnur.source": "Source: Driven Life import eligibility calendar",
+  "car.gtrnur.back": "US 25-year rule: 2027 eligibility calendar",
+  "news.us25cal.related": "Model guide: Nissan Skyline GT-R Nür (BNR34)"
 };
