@@ -226,8 +226,13 @@ function injectContactDock(html, locale, page) {
   if (!html.includes('</body>')) throw new Error('Missing </body> for contact dock');
   return html.replace('</body>', `${markup}</body>`);
 }
+function applyOmitBlocks(html, locale) {
+  // A locale may drop marked template fragments (registry.locales[x].omit); other locales keep them without markers.
+  const omit = new Set(registry.locales[locale].omit || []);
+  return html.replace(/<!--omit:([A-Za-z0-9]+)-->([\s\S]*?)<!--\/omit:\1-->/g, (_, name, body) => (omit.has(name) ? '' : body));
+}
 function renderPage(page, locale) {
-  let html = read(`src/templates/${page.template}`);
+  let html = applyOmitBlocks(read(`src/templates/${page.template}`), locale);
   html = html.replace(/{{news:([A-Za-z]+)}}/g, (_, kind) => renderNews(kind, locale, page));
   html = html.replace(vehicleTokenPattern, () => renderVehicles(locale));
   html = html.replace(tokenPattern, (_, type, key) => resolveToken(type, key, locale));
@@ -275,8 +280,8 @@ function renderNews(kind, locale, page) {
   const title = record => requireLocale(locale, record.titleKey);
   const summary = record => requireLocale(locale, record.summaryKey);
   if (kind === 'llms') {
-    return Object.keys(registry.locales).map(code => {
-      const list = registry.pages.find(item => item.id === 'news');
+    const list = registry.pages.find(item => item.id === 'news');
+    return pageLocales(list).map(code => {
       return `${requireLocale(code, 'news.title')}: ${facts.site.url}${list.urlPath[code]}\n` + articles.map(record => `- ${requireLocale(code, record.titleKey)}: ${facts.site.url}${articlePage(record).urlPath[code]}`).join('\n');
     }).join('\n\n');
   }
