@@ -372,6 +372,7 @@ export default {
   "car.gtrnur.source": "Source: Driven Life import eligibility calendar",
   "car.gtrnur.back": "US 25-year rule: 2027 eligibility calendar",
   "news.us25cal.related": "Model guide: Nissan Skyline GT-R Nür (BNR34)",
+  "news.us25cal.relatedUsa": "US buyer guide: importing a Japanese car to the USA",
   "car.rx7sr.metaTitle": "Mazda RX-7 Spirit R (FD3S): US 25-Year Import Eligibility",
   "car.rx7sr.metaDesc": "The RX-7 Spirit R (FD3S), the final limited edition of the RX-7, reaches the US 25-year rule from April 2027, counted from each car's build month. How to check the plate, read the auction sheet and buy one at a Japanese dealer auction at actual cost.",
   "car.rx7sr.tag": "US 25-year rule · Model guide",

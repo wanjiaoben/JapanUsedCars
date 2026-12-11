@@ -15,7 +15,8 @@ const registry = {
       "htmlLang": "ru",
       "ogLocale": "ru_RU",
       "basePath": "/ru/",
-      "label": "RU"
+      "label": "RU",
+      "omit": ["enOnlyUsa"]
     },
     "zh-hans": {
       "code": "zh-hans",
@@ -23,7 +24,7 @@ const registry = {
       "ogLocale": "zh_CN",
       "basePath": "/zh-hans/",
       "label": "简体",
-      "omit": ["whyTitleTail", "faqTitleTail", "japanRegistrationTags", "heroTitleOkinawa"]
+      "omit": ["whyTitleTail", "faqTitleTail", "japanRegistrationTags", "heroTitleOkinawa", "enOnlyUsa"]
     },
     "zh-hant": {
       "code": "zh-hant",
@@ -31,7 +32,7 @@ const registry = {
       "ogLocale": "zh_TW",
       "basePath": "/zh-hant/",
       "label": "繁體",
-      "omit": ["whyTitleTail", "faqTitleTail", "japanRegistrationTags", "heroTitleOkinawa"]
+      "omit": ["whyTitleTail", "faqTitleTail", "japanRegistrationTags", "heroTitleOkinawa", "enOnlyUsa"]
     }
   },
   "pages": [
@@ -151,6 +152,28 @@ const registry = {
       },
       "urlPath": {
         "en": "/uk/"
+      }
+    },
+    {
+      "id": "usa",
+      "template": "country-usa.html",
+      "locales": [
+        "en"
+      ],
+      "htmlLang": {
+        "en": "en-US"
+      },
+      "ogLocale": {
+        "en": "en_US"
+      },
+      "hreflang": {
+        "en": "en"
+      },
+      "output": {
+        "en": "usa/index.html"
+      },
+      "urlPath": {
+        "en": "/usa/"
       }
     },
     {
