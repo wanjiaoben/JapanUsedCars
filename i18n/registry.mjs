@@ -23,7 +23,7 @@ const registry = {
       "ogLocale": "zh_CN",
       "basePath": "/zh-hans/",
       "label": "简体",
-      "omit": ["whyTitleTail", "faqTitleTail", "japanRegistrationTags"]
+      "omit": ["whyTitleTail", "faqTitleTail", "japanRegistrationTags", "heroTitleOkinawa"]
     },
     "zh-hant": {
       "code": "zh-hant",
@@ -31,7 +31,7 @@ const registry = {
       "ogLocale": "zh_TW",
       "basePath": "/zh-hant/",
       "label": "繁體",
-      "omit": ["whyTitleTail", "faqTitleTail", "japanRegistrationTags"]
+      "omit": ["whyTitleTail", "faqTitleTail", "japanRegistrationTags", "heroTitleOkinawa"]
     }
   },
   "pages": [
