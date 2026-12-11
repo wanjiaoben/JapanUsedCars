@@ -371,5 +371,6 @@ export default {
   "car.gtrnur.juc": "JUC, operated by CATALINA JAPAN K.K., provides Japanese used-car auction bidding and export services for overseas buyers. Fees are confirmed in a written quotation. Tell us by WhatsApp or email which car you are looking for and where it will be imported.",
   "car.gtrnur.source": "Source: Driven Life import eligibility calendar",
   "car.gtrnur.back": "US 25-year rule: 2027 eligibility calendar",
-  "news.us25cal.related": "Model guide: Nissan Skyline GT-R Nür (BNR34)"
+  "news.us25cal.related": "Model guide: Nissan Skyline GT-R Nür (BNR34)",
+  "news.us25cal.relatedUsa": "US buyer guide: importing a Japanese car to the USA"
 };

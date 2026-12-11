@@ -226,8 +226,13 @@ function injectContactDock(html, locale, page) {
   if (!html.includes('</body>')) throw new Error('Missing </body> for contact dock');
   return html.replace('</body>', `${markup}</body>`);
 }
+function applyOmitBlocks(html, locale) {
+  // A locale may drop marked template fragments (registry.locales[x].omit); other locales keep them without markers.
+  const omit = new Set(registry.locales[locale].omit || []);
+  return html.replace(/<!--omit:([A-Za-z0-9]+)-->([\s\S]*?)<!--\/omit:\1-->/g, (_, name, body) => (omit.has(name) ? '' : body));
+}
 function renderPage(page, locale) {
-  let html = read(`src/templates/${page.template}`);
+  let html = applyOmitBlocks(read(`src/templates/${page.template}`), locale);
   html = html.replace(/{{news:([A-Za-z]+)}}/g, (_, kind) => renderNews(kind, locale, page));
   html = html.replace(vehicleTokenPattern, () => renderVehicles(locale));
   html = html.replace(tokenPattern, (_, type, key) => resolveToken(type, key, locale));
@@ -287,7 +292,7 @@ function renderNews(kind, locale, page) {
   if (kind === 'titleAttr') return escapeAttr(title(record));
   if (kind === 'summaryAttr') return escapeAttr(summary(record));
   if (kind === 'schema') return `<script type="application/ld+json">${JSON.stringify({'@context':'https://schema.org','@type':'NewsArticle',headline:title(record),description:summary(record),datePublished:record.date,mainEntityOfPage:absolutize(locale,page),author:{'@type':'Organization',name:record.author}}).replace(/</g,'\\u003c')}</script>`;
-  if (kind === 'article') return `<article class="news-article" data-news-id="${escapeAttr(record.id)}"><h1>${escapeHtml(title(record))}</h1><p class="news-meta"><time datetime="${record.date}">${record.date}</time> · ${escapeHtml(record.author)}</p><p class="lead">${escapeHtml(summary(record))}</p>${record.bodyKeys.map(key => `<p>${escapeHtml(requireLocale(locale,key))}</p>`).join('\n')}${record.related ? `<p class="news-related"><a href="${escapeAttr(record.related.path)}">${escapeHtml(requireLocale(locale, record.related.labelKey))} &rarr;</a></p>` : ''}<p class="news-source"><a href="${escapeAttr(record.sourceUrl)}">${escapeHtml(requireLocale(locale,'news.source'))}</a></p></article>`;
+  if (kind === 'article') return `<article class="news-article" data-news-id="${escapeAttr(record.id)}"><h1>${escapeHtml(title(record))}</h1><p class="news-meta"><time datetime="${record.date}">${record.date}</time> · ${escapeHtml(record.author)}</p><p class="lead">${escapeHtml(summary(record))}</p>${record.bodyKeys.map(key => `<p>${escapeHtml(requireLocale(locale,key))}</p>`).join('\n')}${[].concat(record.related || []).filter(rel => !rel.locales || rel.locales.includes(locale)).map(rel => `<p class="news-related"><a href="${escapeAttr(rel.path)}">${escapeHtml(requireLocale(locale, rel.labelKey))} &rarr;</a></p>`).join('')}<p class="news-source"><a href="${escapeAttr(record.sourceUrl)}">${escapeHtml(requireLocale(locale,'news.source'))}</a></p></article>`;
   throw new Error(`Unknown news token: ${kind}`);
 }
 

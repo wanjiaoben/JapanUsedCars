@@ -15,7 +15,8 @@ const registry = {
       "htmlLang": "ru",
       "ogLocale": "ru_RU",
       "basePath": "/ru/",
-      "label": "RU"
+      "label": "RU",
+      "omit": ["enOnlyUsa"]
     }
   },
   "pages": [
@@ -99,6 +100,28 @@ const registry = {
       },
       "urlPath": {
         "en": "/uk/"
+      }
+    },
+    {
+      "id": "usa",
+      "template": "country-usa.html",
+      "locales": [
+        "en"
+      ],
+      "htmlLang": {
+        "en": "en-US"
+      },
+      "ogLocale": {
+        "en": "en_US"
+      },
+      "hreflang": {
+        "en": "en"
+      },
+      "output": {
+        "en": "usa/index.html"
+      },
+      "urlPath": {
+        "en": "/usa/"
       }
     },
     {
