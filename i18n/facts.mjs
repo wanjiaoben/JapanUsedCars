@@ -3,7 +3,8 @@ export default {
     "name": "Okinawa Auto",
     "displayName": "OKINAWA AUTO",
     "network": "OkinawaOnline",
-    "company": "Okinawa Auto"
+    "company": "CATALINA JAPAN K.K.",
+    "secondhandPermit": "971011900126"
   },
   "site": {
     "url": "https://japanusedcars.nice.okinawa",
@@ -216,7 +217,9 @@ export default {
         {
           "path": "/usa/",
           "labelKey": "news.us25cal.relatedUsa",
-          "locales": ["en"]
+          "locales": [
+            "en"
+          ]
         }
       ]
     },

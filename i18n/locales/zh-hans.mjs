@@ -215,5 +215,7 @@ export default {
   "vehicle.category.hybridMpv": "混动 MPV",
   "vehicle.category.luxuryMpv": "豪华 MPV",
   "vehicle.category.passengerCommercialVan": "客货两用车",
-  "vehicle.cta.sourceModel": "请我们找这款车"
+  "vehicle.cta.sourceModel": "请我们找这款车",
+  "footer.permitLabel": "古物商许可：冲绳县公安委员会许可 第",
+  "footer.permitSuffix": "号"
 };

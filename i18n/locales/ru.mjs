@@ -398,5 +398,7 @@ export default {
   "car.rx7sr.back": "Правило 25 лет в США: календарь 2027 года",
   "car.rx7sr.otherModel": "Также допустим в 2027 году: Nissan Skyline GT-R Nür (BNR34)",
   "car.gtrnur.otherModel": "Также допустим в 2027 году: Mazda RX-7 Spirit R (FD3S)",
-  "news.us25cal.related2": "Модель: Mazda RX-7 Spirit R (FD3S)"
+  "news.us25cal.related2": "Модель: Mazda RX-7 Spirit R (FD3S)",
+  "footer.permitLabel": "Разрешение на торговлю подержанными товарами: Комиссия общественной безопасности префектуры Окинава, № ",
+  "footer.permitSuffix": "."
 };
