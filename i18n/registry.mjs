@@ -16,6 +16,22 @@ const registry = {
       "ogLocale": "ru_RU",
       "basePath": "/ru/",
       "label": "RU"
+    },
+    "zh-hans": {
+      "code": "zh-hans",
+      "htmlLang": "zh-Hans",
+      "ogLocale": "zh_CN",
+      "basePath": "/zh-hans/",
+      "label": "简体",
+      "omit": ["whyTitleTail", "faqTitleTail", "japanRegistrationTags", "heroTitleOkinawa"]
+    },
+    "zh-hant": {
+      "code": "zh-hant",
+      "htmlLang": "zh-Hant",
+      "ogLocale": "zh_TW",
+      "basePath": "/zh-hant/",
+      "label": "繁體",
+      "omit": ["whyTitleTail", "faqTitleTail", "japanRegistrationTags", "heroTitleOkinawa"]
     }
   },
   "pages": [
@@ -24,15 +40,23 @@ const registry = {
       "template": "home.html",
       "output": {
         "en": "index.html",
-        "ru": "ru/index.html"
+        "ru": "ru/index.html",
+        "zh-hans": "zh-hans/index.html",
+        "zh-hant": "zh-hant/index.html"
       },
       "urlPath": {
         "en": "/",
-        "ru": "/ru/"
+        "ru": "/ru/",
+        "zh-hans": "/zh-hans/",
+        "zh-hant": "/zh-hant/"
       }
     },
     {
       "id": "how",
+      "locales": [
+        "en",
+        "ru"
+      ],
       "template": "how-it-works.html",
       "output": {
         "en": "how-it-works/index.html",
@@ -45,6 +69,10 @@ const registry = {
     },
     {
       "id": "pricing",
+      "locales": [
+        "en",
+        "ru"
+      ],
       "template": "pricing.html",
       "output": {
         "en": "pricing/index.html",
@@ -57,6 +85,10 @@ const registry = {
     },
     {
       "id": "faq",
+      "locales": [
+        "en",
+        "ru"
+      ],
       "template": "faq.html",
       "output": {
         "en": "faq/index.html",
@@ -69,6 +101,10 @@ const registry = {
     },
     {
       "id": "car-gtr-nur-bnr34",
+      "locales": [
+        "en",
+        "ru"
+      ],
       "template": "model-25yr-gtr-nur.html",
       "output": {
         "en": "cars/nissan-skyline-gt-r-nur-bnr34/index.html",
@@ -196,6 +232,10 @@ const registry = {
     },
     {
       "id": "news",
+      "locales": [
+        "en",
+        "ru"
+      ],
       "template": "news-index.html",
       "output": {
         "en": "news/index.html",
@@ -214,5 +254,6 @@ const registry = {
     }
   ]
 };
-registry.pages.push(...newsPageRecords(facts, registry.locales));
+// News articles exist in English and Russian only.
+registry.pages.push(...newsPageRecords(facts, {en: registry.locales.en, ru: registry.locales.ru}));
 export default registry;
