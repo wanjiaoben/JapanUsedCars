@@ -1,5 +1,5 @@
 export default {
-  "contact.wechat.label": "微訊號",
+  "contact.wechat.label": "微信號",
   "countries.Australia": "澳大利亞",
   "countries.Bangladesh": "孟加拉國",
   "countries.Bolivia": "玻利維亞",
@@ -108,7 +108,7 @@ export default {
   "home.contact.title.b": "下一輛車了嗎？",
   "home.faq.title.a": "沖繩二手車與日本二手車出口常見問題",
   "home.guides.auction.link": "看拍賣檢查表指南（英文）",
-  "home.guides.auction.text": "整體評分、內飾評分、車身圖損傷程式碼和日本年號，用淺顯的英文一一解釋。",
+  "home.guides.auction.text": "整體評分、內飾評分、車身圖損傷代碼和日本年號，用淺顯的英文一一解釋。",
   "home.guides.auction.title": "看懂拍賣檢查表",
   "home.guides.faq.link": "開啟常見問題",
   "home.guides.faq.text": "哪些國家和地區能進口、右舵車、車齡限制、付款安全、船期和取消。",
