@@ -398,5 +398,7 @@ export default {
   "car.rx7sr.back": "US 25-year rule: 2027 eligibility calendar",
   "car.rx7sr.otherModel": "Also eligible in 2027: Nissan Skyline GT-R Nür (BNR34)",
   "car.gtrnur.otherModel": "Also eligible in 2027: Mazda RX-7 Spirit R (FD3S)",
-  "news.us25cal.related2": "Model guide: Mazda RX-7 Spirit R (FD3S)"
+  "news.us25cal.related2": "Model guide: Mazda RX-7 Spirit R (FD3S)",
+  "footer.permitLabel": "Secondhand dealer permit: Okinawa Prefectural Public Safety Commission No. ",
+  "footer.permitSuffix": "."
 };

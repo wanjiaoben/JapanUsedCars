@@ -215,5 +215,7 @@ export default {
   "vehicle.category.hybridMpv": "油電混合 MPV",
   "vehicle.category.luxuryMpv": "豪華 MPV",
   "vehicle.category.passengerCommercialVan": "客貨兩用車",
-  "vehicle.cta.sourceModel": "請我們找這款車"
+  "vehicle.cta.sourceModel": "請我們找這款車",
+  "footer.permitLabel": "古物商許可：沖繩縣公安委員會許可 第",
+  "footer.permitSuffix": "號"
 };
