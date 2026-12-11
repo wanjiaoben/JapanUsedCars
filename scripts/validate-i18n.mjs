@@ -134,7 +134,7 @@ function assertJsonLdAndFaq() {
     const scripts = textBetween(html, /<script type="application\/ld\+json">([\s\S]*?)<\/script>/g);
     for (const body of scripts) JSON.parse(body);
   }
-  for (const file of ['index.html', 'ru/index.html', 'uk/index.html', 'ireland/index.html']) {
+  for (const file of ['index.html', 'ru/index.html', 'zh-hans/index.html', 'zh-hant/index.html', 'uk/index.html', 'ireland/index.html']) {
     if (!fs.existsSync(path.join(root, file))) continue;
     const html = read(file);
     const faqBody = textBetween(html, /<script type="application\/ld\+json">([\s\S]*?)<\/script>/g).find((s) => s.includes('FAQPage'));
@@ -222,7 +222,7 @@ function assertCanonicalHreflangAndSitemap() {
   }
 }
 function assertFormContract() {
-  for (const file of ['index.html', 'ru/index.html']) {
+  for (const file of ['index.html', 'ru/index.html', 'zh-hans/index.html', 'zh-hant/index.html']) {
     const html = read(file);
     for (const fragment of [facts.form.endpoint, `site: '${facts.form.site}'`, `sourceSite: '${facts.form.sourceSite}'`, 'response.ok', 'result.ok', 'turnstileToken']) {
       if (!html.includes(fragment)) fail(`Form contract fragment missing in ${file}: ${fragment}`);
@@ -464,6 +464,7 @@ function collectAllowedLatinItems() {
   for (const name of ['49 CFR 591.5(i)(1)', 'EPA', 'Section 232', 'DMV', 'CARB', 'JUC']) add(name, 'Muse-1208-04 approved regulation, agency and brand names');
   for (const name of ['Driven Life', 'Honda Civic Type R EP3', 'EP3', 'GT-R Nür BNR34', 'Lancer Evolution VII GT-A', 'RX-7 Spirit R FD3S', 'RX-7 Spirit R', 'GT-R Nür', 'NSX-R NA2', 'N-Box JF1']) add(name, 'Muse-1210-08 approved source and car model names');
   for (const name of ['Nissan Skyline GT-R Nür (BNR34)', 'Nissan Skyline GT-R Nür', 'Skyline GT-R V-spec II Nür', 'M-spec Nür', 'BNR34', 'R34', 'GT-R Nür', 'Nür', 'Driven Life']) add(name, 'HB-738 car model and source names');
+  for (const name of ['Mazda RX-7 Spirit R (FD3S)', 'RX-7 Spirit R (FD3S)', 'Mazda RX-7 Spirit R', 'RX-7 Spirit R', 'RX-7', 'Spirit R', 'FD3S', 'Mazda', 'Type A', 'Type B', 'Type C', '49 CFR 591.5(i)', '49 CFR 591.5', 'eCFR', 'EPA', 'S', 'C', 'W', 'X', 'XX', 'Driven Life']) add(name, 'HB-787 car model, regulation and auction-sheet code names');
   add('WeChat', 'contact channel');
   add(facts.contact.email, 'contact email');
   add(facts.site.host, 'site host');
@@ -512,7 +513,7 @@ function assertRussianLatinAllowlist(extraDocuments = []) {
     const remaining = removeAllowedLatinSpans(scanParts.join('\n'), allowed);
     const leaked = remaining.match(/[A-Za-z][A-Za-z0-9+&./:'() -]*/);
     if (leaked) fail(`Unallowlisted Latin text in ${file}: ${leaked[0].trim()}`);
-    const approved = ['車検', '抹消登録'];
+    const approved = ['車検', '抹消登録', ...Object.values(registry.locales).map((info) => info.label)];
     const withoutApprovedJapaneseSection = html.replace(/<!-- JAPANESE SECTION -->[\s\S]*?<!-- FOOTER -->/, '<!-- FOOTER -->').replace(/日本語/g, '');
     const stripped = approved.reduce((body, item) => body.split(item).join(''), withoutApprovedJapaneseSection);
     if (/[ぁ-んァ-ン一-龯]/.test(stripped)) fail(`Unexpected Japanese/CJK in ${file}`);
@@ -575,6 +576,19 @@ function assertSyntheticThirdLocaleBuild() {
   fs.rmSync(tempRoot, { recursive: true, force: true });
   console.log('synthetic third locale build passed');
 }
+function assertChineseHomes() {
+  // HB-783: Chinese homes drop the three Japan-registration tags and the English FAQ heading tail; English keeps them.
+  const en = read('index.html');
+  for (const file of ['zh-hans/index.html', 'zh-hant/index.html']) {
+    const html = read(file);
+    for (const phrase of ['Registration Help', 'Foreign License OK', 'Military Welcome', '<!--omit:']) if (html.includes(phrase)) fail(`${file} contains ${phrase}`);
+    const faqTitle = /id="faq"[\s\S]*?<h2 class="section-title">([\s\S]*?)<\/h2>/.exec(html);
+    if (!faqTitle || /<em>|[A-Za-z]/.test(faqTitle[1])) fail(`${file} FAQ heading is not a single Chinese sentence`);
+    if ((html.match(/<div class="vehicle-img">/g) || []).length !== Object.keys(facts.vehicles).length) fail(`${file} vehicle count mismatch`);
+  }
+  for (const phrase of ['Registration Help', 'Foreign License OK', 'Military Welcome']) if (!en.includes(phrase)) fail(`English home lost ${phrase}`);
+  if (en.includes('<!--omit:')) fail('English home contains omit markers');
+}
 function assertRobotsUnchanged() {
   const current = read('robots.txt');
   const head = fs.readFileSync(0, 'utf8');
@@ -599,5 +613,6 @@ assertShareImage();
 assertNewGuidePages();
 assertRussianLatinAllowlist();
 assertRussianLatinRegressionTests();
+assertChineseHomes();
 assertSyntheticThirdLocaleBuild();
 console.log('i18n validation passed');

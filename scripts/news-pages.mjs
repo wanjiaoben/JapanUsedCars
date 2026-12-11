@@ -7,7 +7,7 @@ export function newsPageRecords(facts, locales) {
     if (!/^\d{4}-\d{2}-\d{2}$/.test(record.date) || !record.author || !record.sourceUrl.startsWith('https://')) throw new Error('Invalid news facts');
     ids.add(record.id); slugs.add(record.slug);
     return {
-      id: `news-${record.id}`, newsId: record.id, template: 'news-article.html',
+      id: `news-${record.id}`, newsId: record.id, template: 'news-article.html', locales: Object.keys(locales),
       output: Object.fromEntries(Object.entries(locales).map(([code, locale]) => [code, `${locale.basePath.slice(1)}news/${record.slug}/index.html`])),
       urlPath: Object.fromEntries(Object.entries(locales).map(([code, locale]) => [code, `${locale.basePath}news/${record.slug}/`]))
     };

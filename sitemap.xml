@@ -4,12 +4,32 @@
     <loc>https://japanusedcars.nice.okinawa/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://japanusedcars.nice.okinawa/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://japanusedcars.nice.okinawa/ru/" />
+    <xhtml:link rel="alternate" hreflang="zh-hans" href="https://japanusedcars.nice.okinawa/zh-hans/" />
+    <xhtml:link rel="alternate" hreflang="zh-hant" href="https://japanusedcars.nice.okinawa/zh-hant/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://japanusedcars.nice.okinawa/" />
   </url>
   <url>
     <loc>https://japanusedcars.nice.okinawa/ru/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://japanusedcars.nice.okinawa/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://japanusedcars.nice.okinawa/ru/" />
+    <xhtml:link rel="alternate" hreflang="zh-hans" href="https://japanusedcars.nice.okinawa/zh-hans/" />
+    <xhtml:link rel="alternate" hreflang="zh-hant" href="https://japanusedcars.nice.okinawa/zh-hant/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://japanusedcars.nice.okinawa/" />
+  </url>
+  <url>
+    <loc>https://japanusedcars.nice.okinawa/zh-hans/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://japanusedcars.nice.okinawa/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://japanusedcars.nice.okinawa/ru/" />
+    <xhtml:link rel="alternate" hreflang="zh-hans" href="https://japanusedcars.nice.okinawa/zh-hans/" />
+    <xhtml:link rel="alternate" hreflang="zh-hant" href="https://japanusedcars.nice.okinawa/zh-hant/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://japanusedcars.nice.okinawa/" />
+  </url>
+  <url>
+    <loc>https://japanusedcars.nice.okinawa/zh-hant/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://japanusedcars.nice.okinawa/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://japanusedcars.nice.okinawa/ru/" />
+    <xhtml:link rel="alternate" hreflang="zh-hans" href="https://japanusedcars.nice.okinawa/zh-hans/" />
+    <xhtml:link rel="alternate" hreflang="zh-hant" href="https://japanusedcars.nice.okinawa/zh-hant/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://japanusedcars.nice.okinawa/" />
   </url>
   <url>
@@ -59,6 +79,18 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://japanusedcars.nice.okinawa/cars/nissan-skyline-gt-r-nur-bnr34/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://japanusedcars.nice.okinawa/ru/cars/nissan-skyline-gt-r-nur-bnr34/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://japanusedcars.nice.okinawa/cars/nissan-skyline-gt-r-nur-bnr34/" />
+  </url>
+  <url>
+    <loc>https://japanusedcars.nice.okinawa/cars/mazda-rx-7-spirit-r-fd3s/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://japanusedcars.nice.okinawa/cars/mazda-rx-7-spirit-r-fd3s/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://japanusedcars.nice.okinawa/ru/cars/mazda-rx-7-spirit-r-fd3s/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://japanusedcars.nice.okinawa/cars/mazda-rx-7-spirit-r-fd3s/" />
+  </url>
+  <url>
+    <loc>https://japanusedcars.nice.okinawa/ru/cars/mazda-rx-7-spirit-r-fd3s/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://japanusedcars.nice.okinawa/cars/mazda-rx-7-spirit-r-fd3s/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://japanusedcars.nice.okinawa/ru/cars/mazda-rx-7-spirit-r-fd3s/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://japanusedcars.nice.okinawa/cars/mazda-rx-7-spirit-r-fd3s/" />
   </url>
   <url>
     <loc>https://japanusedcars.nice.okinawa/uk/</loc>

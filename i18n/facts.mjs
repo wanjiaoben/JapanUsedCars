@@ -210,6 +210,10 @@ export default {
           "labelKey": "news.us25cal.related"
         },
         {
+          "path": "/cars/mazda-rx-7-spirit-r-fd3s/",
+          "labelKey": "news.us25cal.related2"
+        },
+        {
           "path": "/usa/",
           "labelKey": "news.us25cal.relatedUsa",
           "locales": ["en"]

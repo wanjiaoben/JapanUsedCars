@@ -587,8 +587,8 @@
   <div class="hero-tag">{{text:home.hero.kicker}}</div>
   <h1>
     {{text:home.hero.title1}}<br>
-    <em>{{text:home.hero.title2}}</em><br>
-    {{text:home.hero.title.okinawa}}
+    <em>{{text:home.hero.title2}}</em><!--omit:heroTitleOkinawa--><br>
+    {{text:home.hero.title.okinawa}}<!--/omit:heroTitleOkinawa-->
   </h1>
   <p class="hero-sub">
     {{text:home.hero.desc}}
@@ -613,7 +613,7 @@
 <!-- WHY JAPAN -->
 <section id="why">
   <div class="section-tag">{{text:home.why.kicker}}</div>
-  <h2 class="section-title">{{text:home.why.title.a}} <em>{{text:home.why.title.b}}</em> {{text:home.why.title.c}}</h2>
+  <h2 class="section-title">{{text:home.why.title.a}} <em>{{text:home.why.title.b}}</em><!--omit:whyTitleTail--> {{text:home.why.title.c}}<!--/omit:whyTitleTail--></h2>
   <div class="divider"></div>
   <div class="why-grid">
     <div class="why-card">
@@ -676,10 +676,10 @@
       <div class="service-tags">
         <span class="tag">{{text:home.serviceTags.okinawaLocal}}</span>
         <span class="tag">{{text:home.serviceTags.englishSupport}}</span>
-        <span class="tag">{{text:home.serviceTags.registrationHelp}}</span>
+        <!--omit:japanRegistrationTags--><span class="tag">{{text:home.serviceTags.registrationHelp}}</span><!--/omit:japanRegistrationTags-->
         <span class="tag">{{text:home.offer.tag.auctionAgent}}</span>
-        <span class="tag">{{text:home.serviceTags.foreignLicenseOk}}</span>
-        <span class="tag">{{text:home.serviceTags.militaryWelcome}}</span>
+        <!--omit:japanRegistrationTags--><span class="tag">{{text:home.serviceTags.foreignLicenseOk}}</span><!--/omit:japanRegistrationTags-->
+        <!--omit:japanRegistrationTags--><span class="tag">{{text:home.serviceTags.militaryWelcome}}</span><!--/omit:japanRegistrationTags-->
       </div>
     </div>
   </div>
@@ -805,7 +805,7 @@
 <!-- {{text:faqPage.title.b}} -->
 <section class="faq-section" id="faq">
   <div class="section-tag">{{text:faqPage.title.b}}</div>
-  <h2 class="section-title">{{text:home.faq.title.a}} <em>{{text:home.guides.title.b}}</em> {{text:faqPage.title.b}}</h2>
+  <h2 class="section-title">{{text:home.faq.title.a}}<!--omit:faqTitleTail--> <em>{{text:home.guides.title.b}}</em> {{text:faqPage.title.b}}<!--/omit:faqTitleTail--></h2>
   <div class="divider"></div>
   <div class="faq-list">
     <article class="faq-item">

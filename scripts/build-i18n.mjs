@@ -280,8 +280,8 @@ function renderNews(kind, locale, page) {
   const title = record => requireLocale(locale, record.titleKey);
   const summary = record => requireLocale(locale, record.summaryKey);
   if (kind === 'llms') {
-    return Object.keys(registry.locales).map(code => {
-      const list = registry.pages.find(item => item.id === 'news');
+    const list = registry.pages.find(item => item.id === 'news');
+    return pageLocales(list).map(code => {
       return `${requireLocale(code, 'news.title')}: ${facts.site.url}${list.urlPath[code]}\n` + articles.map(record => `- ${requireLocale(code, record.titleKey)}: ${facts.site.url}${articlePage(record).urlPath[code]}`).join('\n');
     }).join('\n\n');
   }
