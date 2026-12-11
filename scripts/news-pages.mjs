@@ -15,5 +15,5 @@ export function newsPageRecords(facts, locales) {
 }
 
 export function newsLocaleKeys(facts) {
-  return Object.values(facts.news).flatMap(record => [record.titleKey, record.summaryKey, ...record.bodyKeys, ...(record.related ? [record.related.labelKey] : [])]);
+  return Object.values(facts.news).flatMap(record => [record.titleKey, record.summaryKey, ...record.bodyKeys, ...[].concat(record.related || []).map(rel => rel.labelKey)]);
 }

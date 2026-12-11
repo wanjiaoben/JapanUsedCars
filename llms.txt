@@ -51,6 +51,7 @@ GEO buyer pages:
 - Hong Kong guide (Traditional Chinese): https://japanusedcars.nice.okinawa/hong-kong/ explains EPD emissions and noise approval, the 14-day customs declaration and 30-day import return (CED336), vehicle examination, first registration with form TD22, first registration tax bands of 46%, 86%, 115% and 132%, and buyer-side responsibilities. 香港買家入口日本右軚二手車指南。
 - Auction sheet guide: https://japanusedcars.nice.okinawa/auction-sheet/ explains Japanese auction sheet overall grades (S, 6, 5, 4.5, 4, 3.5, 3, R, RA), interior grades, body map damage codes (A, U, B, W, S, C, P, X, XX, Y, G) and Japanese era year conversion.
 - Model guide, Nissan Skyline GT-R Nür (BNR34): https://japanusedcars.nice.okinawa/cars/nissan-skyline-gt-r-nur-bnr34/ (Russian: https://japanusedcars.nice.okinawa/ru/cars/nissan-skyline-gt-r-nur-bnr34/) explains when the Nür reaches the US 25-year rule (from February 2027; every car by August 2027) and why the build month on the plate decides.
+- Model guide, Mazda RX-7 Spirit R (FD3S): https://japanusedcars.nice.okinawa/cars/mazda-rx-7-spirit-r-fd3s/ (Russian: https://japanusedcars.nice.okinawa/ru/cars/mazda-rx-7-spirit-r-fd3s/) explains when the Spirit R reaches the US 25-year rule (from April 2027; every car by August 2027), the separate EPA 21-year exemption, what to check on the auction sheet, and how JUC bids at Japanese dealer auctions at actual cost.
 
 Russian pages:
 - https://japanusedcars.nice.okinawa/ru/
