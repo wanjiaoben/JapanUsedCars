@@ -117,6 +117,10 @@ const registry = {
     },
     {
       "id": "car-rx7-spirit-r-fd3s",
+      "locales": [
+        "en",
+        "ru"
+      ],
       "template": "model-25yr-rx7-spirit-r.html",
       "output": {
         "en": "cars/mazda-rx-7-spirit-r-fd3s/index.html",
