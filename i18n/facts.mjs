@@ -193,6 +193,26 @@ export default {
     "beaconUrl": "https://analytics.nice.okinawa/beacon.js"
   },
   "news": {
+    "delica-25-dec-2001": {
+      "id": "delica-25-dec-2001",
+      "slug": "delica-space-gear-december-2001-25-years-us-import",
+      "date": "2026-12-12",
+      "author": "CATALINA JAPAN K.K.",
+      "sourceUrl": "https://tsuisojapan.com/articles/importing-mitsubishi-delica-space-gear-to-us-build-months-2026/",
+      "titleKey": "news.delica25.title",
+      "summaryKey": "news.delica25.summary",
+      "bodyKeys": [
+        "news.delica25.body",
+        "news.delica25.body2",
+        "news.delica25.body3",
+        "news.delica25.body4",
+        "news.delica25.body5",
+        "news.delica25.body6",
+        "news.delica25.body7",
+        "news.delica25.body8",
+        "news.delica25.body9"
+      ]
+    },
     "us-25-year-2027-calendar": {
       "id": "us-25-year-2027-calendar",
       "slug": "us-25-year-rule-2027-eligibility-calendar",
