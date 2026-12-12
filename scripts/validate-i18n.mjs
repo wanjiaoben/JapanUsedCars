@@ -277,7 +277,8 @@ function assertVehiclesSingleSource() {
   const cardCount = (read('index.html').match(/<div class="vehicle-img">/g) || []).length;
   const ruCardCount = (read('ru/index.html').match(/<div class="vehicle-img">/g) || []).length;
   const expected = Object.keys(facts.vehicles).length;
-  if (cardCount !== expected || ruCardCount !== expected) fail(`Generated vehicle count mismatch en=${cardCount} ru=${ruCardCount} expected=${expected}`);
+  // HB-801: Russian home shows no example cars (Japan export ban to Russia: >1900cc, hybrid/EV); English keeps them.
+  if (cardCount !== expected || ruCardCount !== 0) fail(`Generated vehicle count mismatch en=${cardCount} ru=${ruCardCount} expected=${expected}`);
 }
 function assertNoForbiddenClaims() {
   const forbidden = [

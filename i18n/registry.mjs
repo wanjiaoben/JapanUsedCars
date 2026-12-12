@@ -8,7 +8,8 @@ const registry = {
       "htmlLang": "en",
       "ogLocale": "en_US",
       "basePath": "/",
-      "label": "EN"
+      "label": "EN",
+      "omit": ["ruExportNote"]
     },
     "ru": {
       "code": "ru",
@@ -16,7 +17,7 @@ const registry = {
       "ogLocale": "ru_RU",
       "basePath": "/ru/",
       "label": "RU",
-      "omit": ["enOnlyUsa"]
+      "omit": ["enOnlyUsa", "exportRestrictedVehicles"]
     },
     "zh-hans": {
       "code": "zh-hans",
@@ -24,7 +25,7 @@ const registry = {
       "ogLocale": "zh_CN",
       "basePath": "/zh-hans/",
       "label": "简体",
-      "omit": ["whyTitleTail", "faqTitleTail", "japanRegistrationTags", "heroTitleOkinawa", "enOnlyUsa"]
+      "omit": ["whyTitleTail", "faqTitleTail", "japanRegistrationTags", "heroTitleOkinawa", "enOnlyUsa", "ruExportNote"]
     },
     "zh-hant": {
       "code": "zh-hant",
@@ -32,7 +33,7 @@ const registry = {
       "ogLocale": "zh_TW",
       "basePath": "/zh-hant/",
       "label": "繁體",
-      "omit": ["whyTitleTail", "faqTitleTail", "japanRegistrationTags", "heroTitleOkinawa", "enOnlyUsa"]
+      "omit": ["whyTitleTail", "faqTitleTail", "japanRegistrationTags", "heroTitleOkinawa", "enOnlyUsa", "ruExportNote"]
     }
   },
   "pages": [
@@ -103,33 +104,27 @@ const registry = {
     {
       "id": "car-gtr-nur-bnr34",
       "locales": [
-        "en",
-        "ru"
+        "en"
       ],
       "template": "model-25yr-gtr-nur.html",
       "output": {
-        "en": "cars/nissan-skyline-gt-r-nur-bnr34/index.html",
-        "ru": "ru/cars/nissan-skyline-gt-r-nur-bnr34/index.html"
+        "en": "cars/nissan-skyline-gt-r-nur-bnr34/index.html"
       },
       "urlPath": {
-        "en": "/cars/nissan-skyline-gt-r-nur-bnr34/",
-        "ru": "/ru/cars/nissan-skyline-gt-r-nur-bnr34/"
+        "en": "/cars/nissan-skyline-gt-r-nur-bnr34/"
       }
     },
     {
       "id": "car-rx7-spirit-r-fd3s",
       "locales": [
-        "en",
-        "ru"
+        "en"
       ],
       "template": "model-25yr-rx7-spirit-r.html",
       "output": {
-        "en": "cars/mazda-rx-7-spirit-r-fd3s/index.html",
-        "ru": "ru/cars/mazda-rx-7-spirit-r-fd3s/index.html"
+        "en": "cars/mazda-rx-7-spirit-r-fd3s/index.html"
       },
       "urlPath": {
-        "en": "/cars/mazda-rx-7-spirit-r-fd3s/",
-        "ru": "/ru/cars/mazda-rx-7-spirit-r-fd3s/"
+        "en": "/cars/mazda-rx-7-spirit-r-fd3s/"
       }
     },
     {
