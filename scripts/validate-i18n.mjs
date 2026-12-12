@@ -466,6 +466,7 @@ function collectAllowedLatinItems() {
   for (const name of ['Driven Life', 'Honda Civic Type R EP3', 'EP3', 'GT-R Nür BNR34', 'Lancer Evolution VII GT-A', 'RX-7 Spirit R FD3S', 'RX-7 Spirit R', 'GT-R Nür', 'NSX-R NA2', 'N-Box JF1']) add(name, 'Muse-1210-08 approved source and car model names');
   for (const name of ['Nissan Skyline GT-R Nür (BNR34)', 'Nissan Skyline GT-R Nür', 'Skyline GT-R V-spec II Nür', 'M-spec Nür', 'BNR34', 'R34', 'GT-R Nür', 'Nür', 'Driven Life']) add(name, 'HB-738 car model and source names');
   for (const name of ['Mazda RX-7 Spirit R (FD3S)', 'RX-7 Spirit R (FD3S)', 'Mazda RX-7 Spirit R', 'RX-7 Spirit R', 'RX-7', 'Spirit R', 'FD3S', 'Mazda', 'Type A', 'Type B', 'Type C', '49 CFR 591.5(i)', '49 CFR 591.5', 'eCFR', 'EPA', 'S', 'C', 'W', 'X', 'XX', 'Driven Life']) add(name, 'HB-787 car model, regulation and auction-sheet code names');
+  for (const name of ['Mitsubishi Delica Space Gear', 'Delica Space Gear', 'Space Gear', 'Mitsubishi', 'L400', '49 CFR 591.5(i)', 'Carsensor', 'EPA 3520-1', 'Code E', 'Imports Hotline', 'USITC', 'CBP', 'TSUISO', 'Importing a Delica Space Gear (L400) to the US: Build Months (2026)']) add(name, 'HB-817 approved source, agency and car model names');
   add('WeChat', 'contact channel');
   add(facts.contact.email, 'contact email');
   add(facts.site.host, 'site host');
