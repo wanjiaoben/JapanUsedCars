@@ -399,6 +399,7 @@ export default {
   "car.rx7sr.otherModel": "Also eligible in 2027: Nissan Skyline GT-R Nür (BNR34)",
   "car.gtrnur.otherModel": "Also eligible in 2027: Mazda RX-7 Spirit R (FD3S)",
   "news.us25cal.related2": "Model guide: Mazda RX-7 Spirit R (FD3S)",
+  "footer.ruExportNote": "We follow Japan's export rules. For Russia we only supply cars that may legally be exported: petrol and diesel cars up to 1,900 cc, with no hybrids or electric vehicles. We check the buyer and the end recipient before any deal.",
   "footer.permitLabel": "Secondhand dealer permit: Okinawa Prefectural Public Safety Commission No. ",
   "footer.permitSuffix": "."
 };

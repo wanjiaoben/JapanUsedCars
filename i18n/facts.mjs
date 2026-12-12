@@ -208,11 +208,17 @@ export default {
       "related": [
         {
           "path": "/cars/nissan-skyline-gt-r-nur-bnr34/",
-          "labelKey": "news.us25cal.related"
+          "labelKey": "news.us25cal.related",
+          "locales": [
+            "en"
+          ]
         },
         {
           "path": "/cars/mazda-rx-7-spirit-r-fd3s/",
-          "labelKey": "news.us25cal.related2"
+          "labelKey": "news.us25cal.related2",
+          "locales": [
+            "en"
+          ]
         },
         {
           "path": "/usa/",
