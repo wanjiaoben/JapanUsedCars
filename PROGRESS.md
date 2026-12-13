@@ -26,3 +26,5 @@ HB-431 2026-11-28 resume: approved full-name Latin exceptions KEBS/QISJ/CoR/CATA
 HB-783 2026-12-11: added zh-hans/zh-hant home only (/zh-hans/, /zh-hant/) from row-supplied Simplified text + OpenCC s2twp; three Japan-registration tags and English FAQ heading tail omitted via registry omit blocks; other pages and news stay en+ru; EN/RU output changes limited to language switch, hreflang, sitemap. Preview pending Wan.
 
 Duet-1211-54 (2026-12-11, B content): verified company-source copy candidate only; localized qualification / operator identity / partner-rental wording as applicable. No production release, price, payment, entitlement, form, configuration or data changes. Await final-copy approval.
+
+Muse-1213-23: USS November news EN/RU candidate; second-review precision fixes applied throughout body/FAQ. Not published.

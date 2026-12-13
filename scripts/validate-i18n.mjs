@@ -461,6 +461,7 @@ function collectAllowedLatinItems() {
   add('OKINAWA AUTO', 'brand display name');
   add(facts.brand.network, 'brand network id');
   add('WhatsApp', 'contact channel');
+  add('USS', 'Muse-1213-23 auction operator company name');
   for (const name of ['KEBS', 'QISJ', 'CoR', 'CATALINA JAPAN K.K.']) add(name, 'HB-431 approved official or company name');
   for (const name of ['49 CFR 591.5(i)(1)', 'EPA', 'Section 232', 'DMV', 'CARB', 'JUC']) add(name, 'Muse-1208-04 approved regulation, agency and brand names');
   for (const name of ['Driven Life', 'Honda Civic Type R EP3', 'EP3', 'GT-R Nür BNR34', 'Lancer Evolution VII GT-A', 'RX-7 Spirit R FD3S', 'RX-7 Spirit R', 'GT-R Nür', 'NSX-R NA2', 'N-Box JF1']) add(name, 'Muse-1210-08 approved source and car model names');
