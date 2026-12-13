@@ -193,6 +193,23 @@ export default {
     "beaconUrl": "https://analytics.nice.okinawa/beacon.js"
   },
   "news": {
+    "uss-november-2026": {
+      "id": "uss-november-2026",
+      "slug": "uss-november-2026-auction-results",
+      "date": "2026-12-13",
+      "author": "CATALINA JAPAN K.K.",
+      "sourceUrl": "https://www.ussnet.co.jp/ir/library/monthly/index.html",
+      "titleKey": "news.ussNov2026.title",
+      "summaryKey": "news.ussNov2026.summary",
+      "bodyKeys": [
+        "news.ussNov2026.body1",
+        "news.ussNov2026.body2",
+        "news.ussNov2026.body3",
+        "news.ussNov2026.body4",
+        "news.ussNov2026.body5",
+        "news.ussNov2026.body6"
+      ]
+    },
     "delica-25-dec-2001": {
       "id": "delica-25-dec-2001",
       "slug": "delica-space-gear-december-2001-25-years-us-import",
