@@ -193,6 +193,25 @@ export default {
     "beaconUrl": "https://analytics.nice.okinawa/beacon.js"
   },
   "news": {
+    "us25-civic-landcruiser-dec2026": {
+      "id": "us25-civic-landcruiser-dec2026",
+      "slug": "us-25-year-rule-civic-ep3-land-cruiser-70-december-2026",
+      "date": "2026-12-16",
+      "author": "CATALINA JAPAN K.K.",
+      "sourceUrl": "https://drivenlife.co/articles/import-eligibility-calendar/",
+      "titleKey": "news.civicDec2026.title",
+      "summaryKey": "news.civicDec2026.summary",
+      "bodyKeys": [
+        "news.civicDec2026.body1",
+        "news.civicDec2026.body2"
+      ],
+      "related": [
+        {
+          "path": "https://drivenlife.co/articles/how-to-import-a-25-year-old-car-and-title-it/",
+          "labelKey": "news.civicDec2026.source2"
+        }
+      ]
+    },
     "uss-november-2026": {
       "id": "uss-november-2026",
       "slug": "uss-november-2026-auction-results",
