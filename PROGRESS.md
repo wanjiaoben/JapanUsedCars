@@ -28,3 +28,5 @@ HB-783 2026-12-11: added zh-hans/zh-hant home only (/zh-hans/, /zh-hant/) from r
 Duet-1211-54 (2026-12-11, B content): verified company-source copy candidate only; localized qualification / operator identity / partner-rental wording as applicable. No production release, price, payment, entitlement, form, configuration or data changes. Await final-copy approval.
 
 Muse-1213-23: USS November news EN/RU candidate; second-review precision fixes applied throughout body/FAQ. Not published.
+
+Muse-1215-13: Approved Civic EP3 / Land Cruiser 70 December article EN/RU; exact build date, EPA/customs distinction and no fixed duty rate. Content candidate; publication verification pending.
