@@ -290,7 +290,7 @@ export default {
       "slug": "japan-cars-december-2001-us-import-legal",
       "date": "2026-12-08",
       "author": "CATALINA JAPAN K.K.",
-      "sourceUrl": "https://www.ecfr.gov/current/title-49/subtitle-B/chapter-V/part-591/section-591.5",
+      "sourceUrl": "https://japaneseautoworld.com/legal/which-jdm-cars",
       "titleKey": "news.us25.title",
       "summaryKey": "news.us25.summary",
       "bodyKeys": [
