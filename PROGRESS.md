@@ -30,3 +30,5 @@ Duet-1211-54 (2026-12-11, B content): verified company-source copy candidate onl
 Muse-1213-23: USS November news EN/RU candidate; second-review precision fixes applied throughout body/FAQ. Not published.
 
 Muse-1215-13: Approved Civic EP3 / Land Cruiser 70 December article EN/RU; exact build date, EPA/customs distinction and no fixed duty rate. Content candidate; publication verification pending.
+
+HB-923: replace seller CIF quotations with C&F excluding marine insurance across existing languages, metadata and WhatsApp prefill; correct only the specified December 2001 article; preserve destination tax rules, fees, deposits, forms and layout.

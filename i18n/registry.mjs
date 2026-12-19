@@ -239,7 +239,7 @@ const registry = {
       "dock": {
         "aria": "快速聯絡",
         "emailLabel": "電郵",
-        "whatsappPrefill": "你好，我想查詢日本二手車入口香港的 CIF 報價。車型："
+        "whatsappPrefill": "你好，我想查詢日本二手車入口香港的 C&F 報價。車型："
       }
     },
     {

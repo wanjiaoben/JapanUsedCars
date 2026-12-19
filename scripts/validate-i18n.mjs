@@ -144,7 +144,7 @@ function assertJsonLdAndFaq() {
     if (schema.mainEntity.length !== visible.length) fail(`FAQ count mismatch in ${file}`);
     schema.mainEntity.forEach((item, index) => {
       if (item.name !== visible[index][0]) fail(`FAQ question mismatch in ${file} #${index + 1}`);
-      if (item.acceptedAnswer.text !== visible[index][1]) fail(`FAQ answer mismatch in ${file} #${index + 1}`);
+      if (item.acceptedAnswer.text !== decodeHtmlEntities(visible[index][1])) fail(`FAQ answer mismatch in ${file} #${index + 1}`);
     });
   }
 }
@@ -480,7 +480,7 @@ function collectAllowedLatinItems() {
   add('RU', 'language switch label');
   add('FAQ', 'standard page label');
   add('v2026.06.14', 'screenshot mark version');
-  for (const code of ['FOB', 'CIF', 'VAT', 'GST', 'PDF', 'URL', 'km', 'NOVA', 'DVLA', 'VRT', 'NCTS']) add(code, 'technical abbreviation');
+  for (const code of ['FOB', 'C&F', 'CIF', 'VAT', 'GST', 'PDF', 'URL', 'km', 'NOVA', 'DVLA', 'VRT', 'NCTS']) add(code, 'technical abbreviation');
   for (const romaji of ['shaken', 'masshō tōroku']) add(romaji, 'approved Japanese romaji');
   for (const page of registry.pages) {
     for (const locale of pageLocales(page)) add(facts.site.host + page.urlPath[locale], 'registry page URL');
