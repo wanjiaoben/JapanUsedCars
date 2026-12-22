@@ -172,6 +172,72 @@ const registry = {
       }
     },
     {
+      "id": "usa-how-it-works",
+      "template": "usa-how-it-works.html",
+      "locales": [
+        "en"
+      ],
+      "htmlLang": {
+        "en": "en-US"
+      },
+      "ogLocale": {
+        "en": "en_US"
+      },
+      "hreflang": {
+        "en": "en"
+      },
+      "output": {
+        "en": "usa/how-it-works/index.html"
+      },
+      "urlPath": {
+        "en": "/usa/how-it-works/"
+      }
+    },
+    {
+      "id": "usa-fees",
+      "template": "usa-fees.html",
+      "locales": [
+        "en"
+      ],
+      "htmlLang": {
+        "en": "en-US"
+      },
+      "ogLocale": {
+        "en": "en_US"
+      },
+      "hreflang": {
+        "en": "en"
+      },
+      "output": {
+        "en": "usa/fees/index.html"
+      },
+      "urlPath": {
+        "en": "/usa/fees/"
+      }
+    },
+    {
+      "id": "usa-deposit",
+      "template": "usa-deposit.html",
+      "locales": [
+        "en"
+      ],
+      "htmlLang": {
+        "en": "en-US"
+      },
+      "ogLocale": {
+        "en": "en_US"
+      },
+      "hreflang": {
+        "en": "en"
+      },
+      "output": {
+        "en": "usa/deposit/index.html"
+      },
+      "urlPath": {
+        "en": "/usa/deposit/"
+      }
+    },
+    {
       "id": "ireland",
       "template": "country-ireland.html",
       "locales": [
