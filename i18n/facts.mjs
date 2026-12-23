@@ -12,9 +12,9 @@ export default {
   },
   "contact": {
     "email": "info@nice.okinawa",
-    "phoneDisplay": "+81 70-8952-3968",
-    "whatsappNumber": "817089523968",
-    "whatsappUrl": "https://wa.me/817089523968",
+    "phoneDisplay": "+81 90-6856-9631",
+    "whatsappNumber": "819068569631",
+    "whatsappUrl": "https://wa.me/819068569631",
     "mapUrl": "https://www.google.com/maps/search/?api=1&query=Okinawa%2C%20Japan"
   },
   "form": {
