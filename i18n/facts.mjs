@@ -296,7 +296,23 @@ export default {
       "bodyKeys": [
         "news.us25.body",
         "news.us25.body2"
-      ]
+      ],
+      "directAnswers": {
+        "en": [
+          {
+            "q": "How does bidding at a Japanese used car auction work for overseas buyers?",
+            "a": "With JUC, overseas buyers agree written terms first, then place a standing security deposit before the first bid, and the agent bids up to the limit you set. If the bid is lost, nothing is deducted from the deposit; if you win, export and shipping to your port are arranged from there."
+          },
+          {
+            "q": "What fees do Japanese car auction agents charge foreign buyers?",
+            "a": "Fees vary by agent, so ask for the agency fee in writing before you bid. JUC charges an agency fee of JPY 50,000 for winning bids up to JPY 1,000,000 and JPY 100,000 above that, with quotes usually given C&F — ocean freight included, insurance not included."
+          },
+          {
+            "q": "What is the difference between FOB and C&F prices for Japanese used cars?",
+            "a": "An FOB price covers the car delivered on board at the Japanese port, while a C&F price also includes ocean freight to your destination port; neither automatically includes marine insurance or import taxes at destination. JUC quotes are usually C&F, so tell us your destination port and target budget for a comparable figure."
+          }
+        ]
+      }
     },
     "kenya-2027": {
       "id": "kenya-2027",
