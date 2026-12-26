@@ -32,3 +32,5 @@ Muse-1213-23: USS November news EN/RU candidate; second-review precision fixes a
 Muse-1215-13: Approved Civic EP3 / Land Cruiser 70 December article EN/RU; exact build date, EPA/customs distinction and no fixed duty rate. Content candidate; publication verification pending.
 
 HB-923: replace seller CIF quotations with C&F excluding marine insurance across existing languages, metadata and WhatsApp prefill; correct only the specified December 2001 article; preserve destination tax rules, fees, deposits, forms and layout.
+
+Muse-1225-JUCGEO1 (2026-12-26, B content): four C&F reference-price news articles EN/RU (X-Trail to Bristol, Prado to Dar es Salaam, Vezel for Burundi, C-HR for Zimbabwe). Text reviewed (Duet); numbers identical EN/RU. No program, price-list, payment or form changes.
