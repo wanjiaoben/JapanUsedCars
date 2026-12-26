@@ -193,6 +193,66 @@ export default {
     "beaconUrl": "https://analytics.nice.okinawa/beacon.js"
   },
   "news": {
+    "cf-xtrail-bristol-2026-12": {
+      "id": "cf-xtrail-bristol-2026-12",
+      "slug": "nissan-x-trail-2017-japan-to-bristol-uk-cf-price",
+      "date": "2026-12-26",
+      "author": "CATALINA JAPAN K.K.",
+      "sourceUrl": "https://nice.okinawa/en/news/nissan-x-trail-2017-japan-to-bristol-uk-cf-price/",
+      "titleKey": "news.cfXtrail.title",
+      "summaryKey": "news.cfXtrail.summary",
+      "bodyKeys": [
+        "news.cfXtrail.body1",
+        "news.cfXtrail.body2",
+        "news.cfXtrail.body3",
+        "news.cfXtrail.body4"
+      ]
+    },
+    "cf-prado-dar-2026-12": {
+      "id": "cf-prado-dar-2026-12",
+      "slug": "toyota-prado-japan-to-dar-es-salaam-tanzania-cf-price",
+      "date": "2026-12-26",
+      "author": "CATALINA JAPAN K.K.",
+      "sourceUrl": "https://nice.okinawa/en/news/toyota-prado-japan-to-dar-es-salaam-tanzania-cf-price/",
+      "titleKey": "news.cfPrado.title",
+      "summaryKey": "news.cfPrado.summary",
+      "bodyKeys": [
+        "news.cfPrado.body1",
+        "news.cfPrado.body2",
+        "news.cfPrado.body3",
+        "news.cfPrado.body4"
+      ]
+    },
+    "cf-vezel-burundi-2026-12": {
+      "id": "cf-vezel-burundi-2026-12",
+      "slug": "honda-vezel-hybrid-2017-japan-to-burundi-cf-price",
+      "date": "2026-12-26",
+      "author": "CATALINA JAPAN K.K.",
+      "sourceUrl": "https://nice.okinawa/en/news/honda-vezel-hybrid-2017-japan-to-burundi-cf-price/",
+      "titleKey": "news.cfVezel.title",
+      "summaryKey": "news.cfVezel.summary",
+      "bodyKeys": [
+        "news.cfVezel.body1",
+        "news.cfVezel.body2",
+        "news.cfVezel.body3",
+        "news.cfVezel.body4"
+      ]
+    },
+    "cf-chr-zimbabwe-2026-12": {
+      "id": "cf-chr-zimbabwe-2026-12",
+      "slug": "toyota-c-hr-2019-japan-to-zimbabwe-cf-price",
+      "date": "2026-12-26",
+      "author": "CATALINA JAPAN K.K.",
+      "sourceUrl": "https://nice.okinawa/en/news/toyota-c-hr-2019-japan-to-zimbabwe-cf-price/",
+      "titleKey": "news.cfChr.title",
+      "summaryKey": "news.cfChr.summary",
+      "bodyKeys": [
+        "news.cfChr.body1",
+        "news.cfChr.body2",
+        "news.cfChr.body3",
+        "news.cfChr.body4"
+      ]
+    },
     "us25-civic-landcruiser-dec2026": {
       "id": "us25-civic-landcruiser-dec2026",
       "slug": "us-25-year-rule-civic-ep3-land-cruiser-70-december-2026",

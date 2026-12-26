@@ -462,6 +462,7 @@ function collectAllowedLatinItems() {
   add(facts.brand.network, 'brand network id');
   add('WhatsApp', 'contact channel');
   add('USS', 'Muse-1213-23 auction operator company name');
+  for (const name of ['Nissan X-Trail', 'Toyota Land Cruiser Prado', 'Honda Vezel Hybrid', 'Toyota C-HR', '20X Hybrid', 'Hybrid Z', 'S GR Sport', 'G-T', 'TX L', 'TX', '4WD', 'USD', 'JPY', 'C&F', 'C&amp;F']) add(name, 'Muse-1225-JUCGEO1 approved car model names, grades, currency codes and trade term');
   for (const name of ['Civic Type R EP3', 'Toyota Land Cruiser 70', 'Land Cruiser 70']) add(name, 'Muse-1215-13 approved car model names');
   for (const name of ['KEBS', 'QISJ', 'CoR', 'CATALINA JAPAN K.K.']) add(name, 'HB-431 approved official or company name');
   for (const name of ['49 CFR 591.5(i)(1)', 'EPA', 'Section 232', 'DMV', 'CARB', 'JUC']) add(name, 'Muse-1208-04 approved regulation, agency and brand names');
