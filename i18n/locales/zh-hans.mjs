@@ -147,7 +147,7 @@ export default {
   "home.offer.tag.auctionAgent": "二手车代购",
   "home.offer.title.a": "两种方式，",
   "home.offer.title.b": "买到您想要的车",
-  "home.process.agreement.text": "确认车辆、审阅合同，并付订金锁定车辆。",
+  "home.process.agreement.text": "确认车辆、查看合同，竞拍前付款（100万日元；车价不到100万日元的先付一半），余额装船前付清。没拍到全额退（银行手续费客人承担），也可留着拍下一辆。",
   "home.process.agreement.title": "签约",
   "home.process.delivery.text": "车辆连同日本端出口文件运到您指定的港口。目的地的清关、税费、检验、改装、保险和登记，除报价里另有说明外，由买方或目的地的合作方办理。",
   "home.process.delivery.title": "交车",

@@ -361,7 +361,7 @@ export default {
         "en": [
           {
             "q": "How does bidding at a Japanese used car auction work for overseas buyers?",
-            "a": "With JUC, overseas buyers agree written terms first, then place a standing security deposit before the first bid, and the agent bids up to the limit you set. If the bid is lost, nothing is deducted from the deposit; if you win, export and shipping to your port are arranged from there."
+            "a": "With JUC, overseas buyers agree written terms first, then pay before bidding: JPY 1,000,000 for a car totalling JPY 1,000,000 or more, or half for a car under JPY 1,000,000, and the agent bids up to the limit you set. If the car is not won, the amount paid is refunded in full (bank charges are borne by the buyer) or kept for the next car; if you win, the balance is paid before the car is loaded on the vessel."
           },
           {
             "q": "What fees do Japanese car auction agents charge foreign buyers?",
