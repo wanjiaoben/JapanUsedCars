@@ -17,7 +17,7 @@ const registry = {
       "ogLocale": "ru_RU",
       "basePath": "/ru/",
       "label": "RU",
-      "omit": ["enOnlyUsa", "exportRestrictedVehicles"]
+      "omit": ["enOnlyUsa", "exportRestrictedVehicles", "enOnlyGeo"]
     },
     "zh-hans": {
       "code": "zh-hans",
@@ -25,7 +25,7 @@ const registry = {
       "ogLocale": "zh_CN",
       "basePath": "/zh-hans/",
       "label": "简体",
-      "omit": ["whyTitleTail", "faqTitleTail", "japanRegistrationTags", "heroTitleOkinawa", "enOnlyUsa", "ruExportNote"]
+      "omit": ["whyTitleTail", "faqTitleTail", "japanRegistrationTags", "heroTitleOkinawa", "enOnlyUsa", "ruExportNote", "enOnlyGeo"]
     },
     "zh-hant": {
       "code": "zh-hant",
@@ -33,7 +33,7 @@ const registry = {
       "ogLocale": "zh_TW",
       "basePath": "/zh-hant/",
       "label": "繁體",
-      "omit": ["whyTitleTail", "faqTitleTail", "japanRegistrationTags", "heroTitleOkinawa", "enOnlyUsa", "ruExportNote"]
+      "omit": ["whyTitleTail", "faqTitleTail", "japanRegistrationTags", "heroTitleOkinawa", "enOnlyUsa", "ruExportNote", "enOnlyGeo"]
     }
   },
   "pages": [
