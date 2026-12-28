@@ -45,6 +45,7 @@ GEO buyer pages:
 - How it works: explains the export steps from inquiry to arrival at the destination port, including the documents buyers usually prepare.
 - Pricing: explains FOB and C&F quote logic (marine insurance not included in C&F), auction agent fees, inspection, freight, payment timing, and buyer-side destination costs without publishing fixed vehicle prices.
 - FAQ: answers buyer questions about export countries and regions, right-hand drive vehicles, local import restrictions, payment safety, shipping schedules, cancellations, and export documents.
+- Payment: JPY 1,000,000 before bidding for a car totalling JPY 1,000,000 or more; half first for a car under JPY 1,000,000; balance before loading. If the car is not won, the amount paid is refunded in full (bank charges borne by the buyer) or kept for the next car.
 - UK guide: https://japanusedcars.nice.okinawa/uk/ explains Japan-side sourcing and UK-side import, NOVA, approval, DVLA registration, tax and insurance responsibilities for buyers.
 - Ireland guide: https://japanusedcars.nice.okinawa/ireland/ explains Japan-side sourcing and Ireland-side Customs Duty, 23% import VAT, VRT, NOx levy, NCTS timing, documents and insurance responsibilities for buyers.
 - New Zealand guide: https://japanusedcars.nice.okinawa/new-zealand/ explains what NZTA expects on the Japanese export certificate (type designation number, model code, emissions code), frontal impact dates, electronic stability control, border inspection, MPI biosecurity, entry certification and buyer-side responsibilities.
@@ -61,5 +62,7 @@ Russian pages:
 - https://japanusedcars.nice.okinawa/ru/faq/
 
 Русская версия сайта предназначена для русскоязычных покупателей по всему миру и использует те же факты, цены по запросу, контакты и ограничения, что и английская версия. Она не является обещанием перевозки, таможенного оформления, оплаты или доступности конкретного автомобиля для России или какого-либо отдельного маршрута.
+
+Оплата: Если автомобиль не удалось купить на аукционе, оплаченная сумма возвращается полностью (банковские комиссии оплачивает покупатель), либо её можно оставить для следующего автомобиля.
 
 {{news:llms}}

@@ -147,7 +147,7 @@ export default {
   "home.offer.tag.auctionAgent": "二手車代購",
   "home.offer.title.a": "兩種方式，",
   "home.offer.title.b": "買到您想要的車",
-  "home.process.agreement.text": "確認車輛、審閱合同，並付訂金鎖定車輛。",
+  "home.process.agreement.text": "確認車輛、查看合約，競拍前付款（100萬日圓；車價不到100萬日圓的先付一半），餘額裝船前付清。沒拍到全額退（銀行手續費客人承擔），也可留著拍下一輛。",
   "home.process.agreement.title": "簽約",
   "home.process.delivery.text": "車輛連同日本端出口文件運到您指定的港口。目的地的清關、稅費、檢驗、改裝、保險和登記，除報價裡另有說明外，由買方或目的地的合作方辦理。",
   "home.process.delivery.title": "交車",
