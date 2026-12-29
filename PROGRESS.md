@@ -34,3 +34,4 @@ Muse-1215-13: Approved Civic EP3 / Land Cruiser 70 December article EN/RU; exact
 HB-923: replace seller CIF quotations with C&F excluding marine insurance across existing languages, metadata and WhatsApp prefill; correct only the specified December 2001 article; preserve destination tax rules, fees, deposits, forms and layout.
 
 Muse-1225-JUCGEO1 (2026-12-26, B content): four C&F reference-price news articles EN/RU (X-Trail to Bristol, Prado to Dar es Salaam, Vezel for Burundi, C-HR for Zimbabwe). Text reviewed (Duet); numbers identical EN/RU. No program, price-list, payment or form changes.
+- HB-1084（2026-12-29）：新增问答页类型（facts.answers，每页一问，带 FAQ 结构化数据），首批 2 页：/answers/japanese-car-auction-agent-fees/、/answers/cost-to-ship-used-car-japan-to-dar-es-salaam/（英文 + /zh-hans/）。代购费写法统一为「落槌价不到 100 万日元 5 万，100 万及以上 10 万」：12-08 新闻（英、俄）、其直答、usa/fees。相关旧新闻页加回链。回滚：revert 本 PR 合并提交。

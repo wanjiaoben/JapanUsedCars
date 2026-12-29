@@ -234,6 +234,7 @@ function applyOmitBlocks(html, locale) {
 function renderPage(page, locale) {
   let html = applyOmitBlocks(read(`src/templates/${page.template}`), locale);
   html = html.replace(/{{news:([A-Za-z]+)}}/g, (_, kind) => renderNews(kind, locale, page));
+  html = html.replace(/{{answer:([A-Za-z]+)}}/g, (_, kind) => renderAnswer(kind, locale, page));
   html = html.replace(vehicleTokenPattern, () => renderVehicles(locale));
   html = html.replace(tokenPattern, (_, type, key) => resolveToken(type, key, locale));
   if (/{{[^}]+}}/.test(html)) throw new Error(`Residual token in ${page.template} for ${locale}`);
@@ -274,6 +275,30 @@ function renderLlms() {
   write('llms.txt', body);
 }
 
+function renderAnswer(kind, locale, page) {
+  const record = facts.answers[page.answerId];
+  const copy = record?.locales?.[locale];
+  const ui = facts.answersUi[locale];
+  if (!copy || !ui) throw new Error(`Missing answer copy: ${page.answerId} ${locale}`);
+  for (const field of ['title', 'answer', 'next']) if (typeof copy[field] !== 'string' || !copy[field].trim()) throw new Error(`Empty answer field ${field}: ${page.answerId} ${locale}`);
+  if (kind === 'title') return escapeHtml(copy.title);
+  if (kind === 'titleAttr') return escapeAttr(copy.title);
+  if (kind === 'summaryAttr') return escapeAttr(copy.answer);
+  if (kind === 'schema') return `<script type="application/ld+json">${JSON.stringify({'@context':'https://schema.org','@type':'FAQPage',mainEntity:[{'@type':'Question',name:copy.title,acceptedAnswer:{'@type':'Answer',text:copy.answer}}],dateModified:record.date}).replace(/</g,'\\u003c')}</script>`;
+  if (kind === 'article') {
+    const pagePath = path => registry.pages.find(item => item.urlPath[registry.sourceLocale] === path)?.urlPath[locale] || path;
+    const list = copy.list ? `<p>${escapeHtml(copy.listTitle)}</p><ul class="answer-list">${copy.list.map(item => `<li>${escapeHtml(item)}</li>`).join('')}</ul>` : '';
+    const links = (record.links || []).map(link => `<li><a href="${escapeAttr(pagePath(link.path))}">${escapeHtml(link.label[locale])}</a></li>`).join('');
+    return `<article class="news-article answer-page" data-answer-id="${escapeAttr(record.id)}"><h1>${escapeHtml(copy.title)}</h1><p class="lead answer-lead">${escapeHtml(copy.answer)}</p>${list}${(copy.paragraphs || []).map(text => `<p>${escapeHtml(text)}</p>`).join('\n')}<p class="news-meta">${escapeHtml(ui.updated)} <time datetime="${record.date}">${record.date}</time></p><p>${escapeHtml(copy.next)}</p><p class="answer-contact">${escapeHtml(ui.contact)} WhatsApp <a href="${escapeAttr(facts.contact.whatsappUrl)}">${escapeHtml(facts.contact.phoneDisplay)}</a> · ${escapeHtml(ui.email)} <a href="mailto:${escapeAttr(facts.contact.email)}">${escapeHtml(facts.contact.email)}</a></p>${links ? `<h2>${escapeHtml(ui.related)}</h2><ul class="answer-links">${links}</ul>` : ''}</article>`;
+  }
+  throw new Error(`Unknown answer token: ${kind}`);
+}
+function renderRelatedAnswers(record, locale) {
+  const related = Object.values(facts.answers || {}).filter(answer => (answer.relatedNews || []).includes(record.id) && answer.locales[locale]);
+  if (!related.length) return '';
+  const page = answer => registry.pages.find(item => item.answerId === answer.id);
+  return related.map(answer => `<p class="news-related"><a href="${escapeAttr(page(answer).urlPath[locale])}">${escapeHtml(answer.locales[locale].title)} &rarr;</a></p>`).join('');
+}
 function renderNews(kind, locale, page) {
   const articles = Object.values(facts.news).sort((a, b) => b.date.localeCompare(a.date));
   const articlePage = record => registry.pages.find(item => item.newsId === record.id);
@@ -292,7 +317,7 @@ function renderNews(kind, locale, page) {
   if (kind === 'titleAttr') return escapeAttr(title(record));
   if (kind === 'summaryAttr') return escapeAttr(summary(record));
   if (kind === 'schema') return `<script type="application/ld+json">${JSON.stringify({'@context':'https://schema.org','@type':'NewsArticle',headline:title(record),description:summary(record),datePublished:record.date,mainEntityOfPage:absolutize(locale,page),author:{'@type':'Organization',name:record.author}}).replace(/</g,'\\u003c')}</script>`;
-  if (kind === 'article') return `<article class="news-article" data-news-id="${escapeAttr(record.id)}"><h1>${escapeHtml(title(record))}</h1><p class="news-meta"><time datetime="${record.date}">${record.date}</time> · ${escapeHtml(record.author)}</p>${record.directAnswers?.[locale] ? `<section class="direct-answers" aria-label="Quick answers">${record.directAnswers[locale].map(item => `<p><strong>${escapeHtml(item.q)}</strong> ${escapeHtml(item.a)}</p>`).join('')}</section>` : ''}<p class="lead">${escapeHtml(summary(record))}</p>${record.bodyKeys.map(key => `<p>${escapeHtml(requireLocale(locale,key))}</p>`).join('\n')}${[].concat(record.related || []).filter(rel => !rel.locales || rel.locales.includes(locale)).map(rel => `<p class="news-related"><a href="${escapeAttr(rel.path)}">${escapeHtml(requireLocale(locale, rel.labelKey))} &rarr;</a></p>`).join('')}<p class="news-source"><a href="${escapeAttr(record.sourceUrl)}">${escapeHtml(requireLocale(locale,'news.source'))}</a></p></article>`;
+  if (kind === 'article') return `<article class="news-article" data-news-id="${escapeAttr(record.id)}"><h1>${escapeHtml(title(record))}</h1><p class="news-meta"><time datetime="${record.date}">${record.date}</time> · ${escapeHtml(record.author)}</p>${record.directAnswers?.[locale] ? `<section class="direct-answers" aria-label="Quick answers">${record.directAnswers[locale].map(item => `<p><strong>${escapeHtml(item.q)}</strong> ${escapeHtml(item.a)}</p>`).join('')}</section>` : ''}<p class="lead">${escapeHtml(summary(record))}</p>${record.bodyKeys.map(key => `<p>${escapeHtml(requireLocale(locale,key))}</p>`).join('\n')}${[].concat(record.related || []).filter(rel => !rel.locales || rel.locales.includes(locale)).map(rel => `<p class="news-related"><a href="${escapeAttr(rel.path)}">${escapeHtml(requireLocale(locale, rel.labelKey))} &rarr;</a></p>`).join('')}${renderRelatedAnswers(record, locale)}<p class="news-source"><a href="${escapeAttr(record.sourceUrl)}">${escapeHtml(requireLocale(locale,'news.source'))}</a></p></article>`;
   throw new Error(`Unknown news token: ${kind}`);
 }
 

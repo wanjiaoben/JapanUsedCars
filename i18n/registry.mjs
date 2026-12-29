@@ -1,5 +1,5 @@
 import facts from './facts.mjs';
-import {newsPageRecords} from '../scripts/news-pages.mjs';
+import {newsPageRecords, answerPageRecords} from '../scripts/news-pages.mjs';
 const registry = {
   "sourceLocale": "en",
   "locales": {
@@ -356,4 +356,5 @@ const registry = {
 };
 // News articles exist in English and Russian only.
 registry.pages.push(...newsPageRecords(facts, {en: registry.locales.en, ru: registry.locales.ru}));
+registry.pages.push(...answerPageRecords(facts, registry.locales));
 export default registry;
