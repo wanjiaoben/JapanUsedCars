@@ -365,7 +365,7 @@ export default {
           },
           {
             "q": "What fees do Japanese car auction agents charge foreign buyers?",
-            "a": "Fees vary by agent, so ask for the agency fee in writing before you bid. JUC charges an agency fee of JPY 50,000 for winning bids up to JPY 1,000,000 and JPY 100,000 above that, with quotes usually given C&F — ocean freight included, insurance not included."
+            "a": "Fees vary by agent, so ask for the agency fee in writing before you bid. JUC charges an agency fee of JPY 50,000 when the hammer price is under JPY 1,000,000 and JPY 100,000 when it is JPY 1,000,000 or more, with quotes usually given C&F — ocean freight included, insurance not included."
           },
           {
             "q": "What is the difference between FOB and C&F prices for Japanese used cars?",
@@ -386,5 +386,138 @@ export default {
         "news.kenya.body"
       ]
     }
-  }
+  },
+    "answersUi": {
+      "en": {
+        "updated": "Last updated:",
+        "contact": "Contact:",
+        "email": "email",
+        "related": "Related pages",
+        "answers": "Related answers"
+      },
+      "zh-hans": {
+        "updated": "更新日期：",
+        "contact": "联系方式：",
+        "email": "邮箱",
+        "related": "相关页面",
+        "answers": "相关问答"
+      }
+    },
+    "answers": {
+      "auction-agent-fees": {
+        "id": "auction-agent-fees",
+        "slug": "japanese-car-auction-agent-fees",
+        "date": "2026-12-29",
+        "relatedNews": [
+          "us-25-year-dec-2001",
+          "cf-chr-zimbabwe-2026-12"
+        ],
+        "links": [
+          {
+            "path": "/pricing/",
+            "label": {
+              "en": "Pricing and payment terms",
+              "zh-hans": "报价与付款说明（英文）"
+            }
+          },
+          {
+            "path": "/news/toyota-c-hr-2019-japan-to-zimbabwe-cf-price/",
+            "label": {
+              "en": "What a C&F quote includes: Toyota C-HR example",
+              "zh-hans": "C&F 报价含什么：丰田 C-HR 参考价（英文）"
+            }
+          },
+          {
+            "path": "/news/japan-cars-december-2001-us-import-legal/",
+            "label": {
+              "en": "How bidding works for overseas buyers",
+              "zh-hans": "海外买家怎么竞拍（英文）"
+            }
+          }
+        ],
+        "locales": {
+          "en": {
+            "title": "What fees do Japanese car auction agents charge dealers?",
+            "answer": "Japanese car auction agent fees vary by agent, so ask for the fee in writing before you bid. Our agency fee is JPY 50,000 when the hammer price is under JPY 1,000,000, and JPY 100,000 when the hammer price is JPY 1,000,000 or more. A quote should also itemise the hammer price, Japan-side costs and ocean freight separately, not only give one total.",
+            "paragraphs": [
+              "Payment works as follows: for a car totalling JPY 1,000,000 or more, JPY 1,000,000 is paid before bidding; for a car under JPY 1,000,000, half is paid first; the balance is paid before the car is loaded on the vessel. The car and the terms are confirmed in writing before payment.",
+              "If the car is not won and you ask for a refund, the amount paid is sent back in full within 10 business days of your request, with bank charges borne by the buyer, or it can be kept for the next car. If you decide not to buy a car after we have won it, the amount paid is first applied to the cancellation fee, the loss from re-auctioning the car and any other losses; any amount left over is refunded, and any shortfall is paid by the buyer. Quotes are usually C&F, meaning the vehicle price plus ocean freight to the destination port, with insurance not included."
+            ],
+            "next": "Next step: send us the model, year and mileage range you want, your destination port and your budget. We will check auction candidates first, then give you an itemised written quote."
+          },
+          "zh-hans": {
+            "title": "日本二手车拍卖代理向车商收哪些费用？",
+            "answer": "日本二手车拍卖代购费各家不同，竞拍前应要求代理把费用写进书面报价。我们的代购费：落槌价低于 100 万日元，代购费 5 万日元；落槌价 100 万日元或以上，代购费 10 万日元。代购费之外，报价还应分开列落槌价、日本端费用和海运费，不要只看一个总数。",
+            "paragraphs": [
+              "付款口径：车辆总价 100 万日元或以上，竞拍前先付 100 万日元；总价低于 100 万日元，先付一半；余款在车辆装船前付清。车辆和条件在付款前书面确认。",
+              "如果没有拍到，客人要求退款后 10 个工作日内全额汇出，银行手续费由买家承担；也可以留作下一台车使用。拍到以后不买，已付的钱先抵取消费、重新拍卖的损失和其他损失，多退少补。报价通常为 C&F，即车价加到目的港的海运费，不含保险。"
+            ],
+            "next": "下一步：把想要的车型、年份和里程范围、目的港和预算发给我们，我们先查可竞拍候选车，再给书面拆价报价。"
+          }
+        }
+      },
+      "ship-to-dar-es-salaam": {
+        "id": "ship-to-dar-es-salaam",
+        "slug": "cost-to-ship-used-car-japan-to-dar-es-salaam",
+        "date": "2026-12-29",
+        "relatedNews": [
+          "cf-prado-dar-2026-12",
+          "cf-vezel-burundi-2026-12",
+          "cf-chr-zimbabwe-2026-12"
+        ],
+        "links": [
+          {
+            "path": "/news/toyota-prado-japan-to-dar-es-salaam-tanzania-cf-price/",
+            "label": {
+              "en": "Toyota Land Cruiser Prado to Dar es Salaam: C&F reference price",
+              "zh-hans": "丰田 Prado 到 Dar es Salaam 的 C&F 参考价（英文）"
+            }
+          },
+          {
+            "path": "/news/honda-vezel-hybrid-2017-japan-to-burundi-cf-price/",
+            "label": {
+              "en": "Honda Vezel Hybrid: C&F reference price",
+              "zh-hans": "本田 Vezel Hybrid 的 C&F 参考价（英文）"
+            }
+          },
+          {
+            "path": "/news/toyota-c-hr-2019-japan-to-zimbabwe-cf-price/",
+            "label": {
+              "en": "Toyota C-HR: C&F reference price",
+              "zh-hans": "丰田 C-HR 的 C&F 参考价（英文）"
+            }
+          }
+        ],
+        "locales": {
+          "en": {
+            "title": "How much does it cost to ship a used car from Japan to Dar es Salaam?",
+            "answer": "There is no single fixed price for shipping a used car from Japan to Dar es Salaam, because the total moves with the price of the car itself. Based on December 2026 quote ranges, C&F Dar es Salaam runs roughly from USD 6,300 to USD 22,700, with the gap driven mainly by model and condition. C&F includes the vehicle price and ocean freight to the destination port, and does not include insurance; the freight element itself is also an estimate, to be confirmed for the specific car and sailing.",
+            "listTitle": "December 2026 estimated ranges (C&F Dar es Salaam, insurance not included):",
+            "list": [
+              "Honda Vezel: USD 6,300–7,600",
+              "Toyota C-HR: USD 10,900–14,000",
+              "Toyota Land Cruiser Prado: USD 15,900–22,700"
+            ],
+            "paragraphs": [
+              "These ranges are reference estimates, not a promise of a final price. The actual price depends on that week's auction result, the car's year, mileage, grade and condition, and the formal quotation. A quote includes the estimated hammer price, Japan-side costs, our agency fee and ocean freight; it does not include marine insurance, destination duty and VAT, port charges, registration, or onward transport from the port to the final country."
+            ],
+            "next": "Next step: tell us the model, year and mileage range and your budget, and confirm Dar es Salaam as the destination port. We will check that week's auction candidates and send an itemised quote."
+          },
+          "zh-hans": {
+            "title": "从日本运一台二手车到 Dar es Salaam 要多少钱？",
+            "answer": "从日本运一台二手车到 Dar es Salaam，没有一个固定总价，因为总价随车价变。按 2026 年 12 月的报价区间估算，C&F Dar es Salaam 大致从 USD 6,300 到 USD 22,700，差距主要来自车型和车况。C&F 含车价和到目的港的海运费，不含保险；其中运费本身也是估算，确切运费要按具体车辆和船期确认。",
+            "listTitle": "2026 年 12 月估算区间（C&F Dar es Salaam，不含保险）：",
+            "list": [
+              "Honda Vezel：USD 6,300–7,600",
+              "Toyota C-HR：USD 10,900–14,000",
+              "Toyota Land Cruiser Prado：USD 15,900–22,700"
+            ],
+            "paragraphs": [
+              "这些区间是参考估算，不是成交承诺。实际价格取决于当周拍卖结果、车辆年份和里程、评分和车况，以及正式报价。报价包含落槌估价、日本端费用、代购费和海运费；不含海运保险、目的港关税和增值税、港口费用、上牌费用，以及从港口到最终国家的内陆运输。"
+            ],
+            "next": "下一步：告诉我们车型、年份和里程范围、预算，并确认目的港为 Dar es Salaam，我们查当周可竞拍候选车后给拆价报价。"
+          }
+        }
+      }
+    }
 };

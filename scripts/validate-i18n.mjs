@@ -75,7 +75,7 @@ function assertTokenUsage() {
       if (factTokenKinds.has(kind)) factUsed.add(key);
       if (kind === 'options' && !['countries', 'purposes'].includes(key)) fail(`Unknown options token ${key} in ${file}`);
     }
-    const residue = html.replace(tokenPattern, '').replace(vehicleTokenPattern, '').replace(/{{news:(title|titleAttr|summaryAttr|schema|article|list|llms)}}/g, '').match(/{{[^}]+}}/g);
+    const residue = html.replace(tokenPattern, '').replace(vehicleTokenPattern, '').replace(/{{news:(title|titleAttr|summaryAttr|schema|article|list|llms)}}/g, '').replace(/{{answer:(title|titleAttr|summaryAttr|schema|article)}}/g, '').match(/{{[^}]+}}/g);
     if (residue) fail(`Unsupported token in ${file}: ${residue[0]}`);
   }
   const allKeys = new Set(Object.keys(en));
