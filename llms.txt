@@ -44,6 +44,10 @@ Core pages:
 GEO buyer pages:
 - How it works: explains the export steps from inquiry to arrival at the destination port, including the documents buyers usually prepare.
 - Pricing: explains FOB and C&F quote logic (marine insurance not included in C&F), auction agent fees, inspection, freight, payment timing, and buyer-side destination costs without publishing fixed vehicle prices.
+- Agent fee: JPY 50,000 per car when the hammer price is under JPY 1,000,000; JPY 100,000 per car at JPY 1,000,000 or above. 10% consumption tax is added to the agent fee. Auction fees, inland transport and shipping are charged at actual cost.
+- We source Japanese used vehicles on your behalf, provide the auction inspection sheet for auction-sourced cars, and bid only up to the maximum you approve.
+- Tell us the model, year range, budget and destination port; we confirm availability, condition, pricing and export eligibility for each inquiry.
+- Our C&F quotation includes the car and ocean freight to your destination port, but excludes marine insurance and normal destination-side import costs.
 - FAQ: answers buyer questions about export countries and regions, right-hand drive vehicles, local import restrictions, payment safety, shipping schedules, cancellations, and export documents.
 - Payment: JPY 1,000,000 before bidding for a car totalling JPY 1,000,000 or more; half first for a car under JPY 1,000,000; balance before loading. If the car is not won, the amount paid is refunded in full (bank charges borne by the buyer) or kept for the next car.
 - UK guide: https://japanusedcars.nice.okinawa/uk/ explains Japan-side sourcing and UK-side import, NOVA, approval, DVLA registration, tax and insurance responsibilities for buyers.
@@ -63,7 +67,16 @@ Russian pages:
 
 Русская версия сайта предназначена для русскоязычных покупателей по всему миру и использует те же факты, цены по запросу, контакты и ограничения, что и английская версия. Она не является обещанием перевозки, таможенного оформления, оплаты или доступности конкретного автомобиля для России или какого-либо отдельного маршрута.
 
+Агентская комиссия: 50 000 иен за автомобиль при цене на аукционе менее 1 000 000 иен; 100 000 иен за автомобиль при цене от 1 000 000 иен. К агентской комиссии добавляется потребительский налог 10%. Аукционные сборы, доставка по Японии и морская перевозка оплачиваются по фактической стоимости.
+Мы подбираем подержанные автомобили в Японии по вашему поручению, для автомобилей с аукциона предоставляем аукционный инспекционный лист и делаем ставки только до утверждённого вами максимума.
+Сообщите модель, диапазон годов выпуска, бюджет и порт назначения: по каждому запросу мы подтверждаем наличие, состояние, цену и возможность экспорта.
+Наша цена C&F включает автомобиль и морскую перевозку до вашего порта назначения, но не включает страхование груза и обычные расходы на импорт в стране назначения.
+
 Оплата: Если автомобиль не удалось купить на аукционе, оплаченная сумма возвращается полностью (банковские комиссии оплачивает покупатель), либо её можно оставить для следующего автомобиля.
+
+简体中文：代购费：落札价不到 100 万日元的车每台 5 万日元；100 万日元及以上每台 10 万日元。代购费另加 10% 消费税。拍卖会费用、日本国内运输和海运按实际费用收取。
+繁體中文：代購費：得標價未滿 100 萬日圓的車每台 5 萬日圓；100 萬日圓以上（含）每台 10 萬日圓。代購費另加 10% 消費稅。拍賣會費用、日本國內運輸和海運按實際費用收取。
+日本語：代行手数料：落札価格が100万円未満の車両は1台5万円、100万円以上は1台10万円。代行手数料には別途消費税10%がかかります。オークション費用・国内陸送・海上輸送は実費でご請求します。
 
 Trade news: https://japanusedcars.nice.okinawa/news/
 - How much does a 2017 Nissan X-Trail cost shipped from Japan to Bristol, UK?: https://japanusedcars.nice.okinawa/news/nissan-x-trail-2017-japan-to-bristol-uk-cf-price/

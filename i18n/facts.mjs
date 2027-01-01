@@ -438,7 +438,7 @@ export default {
         "locales": {
           "en": {
             "title": "What fees do Japanese car auction agents charge dealers?",
-            "answer": "Japanese car auction agent fees vary by agent, so ask for the fee in writing before you bid. Our agency fee is JPY 50,000 when the hammer price is under JPY 1,000,000, and JPY 100,000 when the hammer price is JPY 1,000,000 or more. A quote should also itemise the hammer price, Japan-side costs and ocean freight separately, not only give one total.",
+            "answer": "Japanese car auction agent fees vary by agent, so ask for the fee in writing before you bid. Our agency fee is JPY 50,000 when the hammer price is under JPY 1,000,000, and JPY 100,000 when the hammer price is JPY 1,000,000 or more. 10% consumption tax is added to the agency fee. A quote should also itemise the hammer price, Japan-side costs and ocean freight separately, not only give one total.",
             "paragraphs": [
               "Payment works as follows: for a car totalling JPY 1,000,000 or more, JPY 1,000,000 is paid before bidding; for a car under JPY 1,000,000, half is paid first; the balance is paid before the car is loaded on the vessel. The car and the terms are confirmed in writing before payment.",
               "If the car is not won and you ask for a refund, the amount paid is sent back in full within 10 business days of your request, with bank charges borne by the buyer, or it can be kept for the next car. If you decide not to buy a car after we have won it, the amount paid is first applied to the cancellation fee, the loss from re-auctioning the car and any other losses; any amount left over is refunded, and any shortfall is paid by the buyer. Quotes are usually C&F, meaning the vehicle price plus ocean freight to the destination port, with insurance not included."
@@ -447,7 +447,7 @@ export default {
           },
           "zh-hans": {
             "title": "日本二手车拍卖代理向车商收哪些费用？",
-            "answer": "日本二手车拍卖代购费各家不同，竞拍前应要求代理把费用写进书面报价。我们的代购费：落槌价低于 100 万日元，代购费 5 万日元；落槌价 100 万日元或以上，代购费 10 万日元。代购费之外，报价还应分开列落槌价、日本端费用和海运费，不要只看一个总数。",
+            "answer": "日本二手车拍卖代购费各家不同，竞拍前应要求代理把费用写进书面报价。我们的代购费：落槌价低于 100 万日元，代购费 5 万日元；落槌价 100 万日元或以上，代购费 10 万日元。代购费另加 10% 消费税。代购费之外，报价还应分开列落槌价、日本端费用和海运费，不要只看一个总数。",
             "paragraphs": [
               "付款口径：车辆总价 100 万日元或以上，竞拍前先付 100 万日元；总价低于 100 万日元，先付一半；余款在车辆装船前付清。车辆和条件在付款前书面确认。",
               "如果没有拍到，客人要求退款后 10 个工作日内全额汇出，银行手续费由买家承担；也可以留作下一台车使用。拍到以后不买，已付的钱先抵取消费、重新拍卖的损失和其他损失，多退少补。报价通常为 C&F，即车价加到目的港的海运费，不含保险。"
